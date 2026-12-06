@@ -1,0 +1,214 @@
+{
+ "lang": "gl-ES",
+ "title": "Debuxa e adiviña",
+ "names": [
+  "debuxa e adiviña",
+  "xogo de debuxos",
+  "adiviña o debuxo"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Que estou debuxando?",
+   "Que será?",
+   "Adiviñas que é?",
+   "Que cres que é?"
+  ],
+  "no": [
+   "Non.",
+   "Nop.",
+   "Nooon.",
+   "Nada diso.",
+   "Non, proba outra vez.",
+   "Frío.",
+   "Mal."
+  ],
+  "close": [
+   "Case!",
+   "Moi preto!",
+   "Quente!",
+   "Preto!"
+  ],
+  "right": [
+   "Si! {name}! {points} puntos.",
+   "Correcto! {name}. Gañas {points} puntos.",
+   "Si, é {name}! {points} puntos para ti."
+  ],
+  "reveal": [
+   "Era: {name}.",
+   "A resposta era: {name}.",
+   "Tiña que ser: {name}."
+  ],
+  "voice_line": [
+   "Debuxo {shape} para {part}.",
+   "Agora {shape} para {part}.",
+   "Aquí vai {shape} para {part}."
+  ],
+  "voice_part": [
+   "Agora debuxo {part}.",
+   "Aquí vai {part}."
+  ],
+  "teach_start": [
+   "O debuxo de hoxe: {name}. Colle un lapis e unha folla. Debuxo unha parte de cada vez, e ti debuxas comigo. Di outra vez se queres oír un paso de novo.",
+   "Debuxemos! Hoxe: {name}. Colle papel e lapis e debuxa comigo, parte por parte."
+  ],
+  "step_first": [
+   "Comeza con {shape} para {part}.",
+   "Primeiro, {shape} para {part}."
+  ],
+  "step": [
+   "Agora {shape} para {part}.",
+   "Despois {shape} para {part}.",
+   "Debuxa {shape} para {part}."
+  ],
+  "step_last": [
+   "Por último, {shape} para {part}.",
+   "A última parte: {shape} para {part}."
+  ],
+  "step_part": [
+   "Agora debuxa {part}.",
+   "Despois {part}, coma no meu debuxo."
+  ],
+  "teach_done": [
+   "Xa está! O debuxo está rematado. Moi ben!",
+   "Feito! Agora ti tamén o debuxaches. Que bonito!"
+  ],
+  "teach_unknown": "Aínda non sei debuxar {thing}. Sei debuxar, por exemplo: {examples}, e moitos máis.",
+  "what_can": "Sei debuxar {count} cousas: {categories}. Por exemplo: {examples}. Di debuxa e adiviña para xogar, ou ensíname a debuxar para debuxar comigo.",
+  "finished_solo": [
+   "Ese era o último debuxo. Tes {points} puntos en total.",
+   "Rematou o xogo. {points} puntos! Ben debuxado por min, ben adiviñado por ti."
+  ],
+  "welcome_back": "Benvido de novo.",
+  "bye": "A partida está gardada. Di xoga a debuxa e adiviña para continuar.",
+  "list": "{items} e {last}",
+  "rules": "Debuxo liña a liña, e vós adiviñades. Canto menos liñas, máis puntos.",
+  "setup_ask": "Quen xoga? Dicide os vosos nomes, por exemplo Ana, Pedro e eu. Ou só eu.",
+  "setup_ask_again": "A última vez erades {last}. Di os mesmos ca a última vez, ou quen xoga.",
+  "setup_again": "Di quen xoga, por exemplo Ana, Pedro e eu. Ou só eu.",
+  "players_are": "Xogan: {names}.",
+  "me_name": "Ti",
+  "turn": [
+   "{name}, tócache. Que estou debuxando?",
+   "A túa quenda, {name}. Que é?"
+  ],
+  "right_player": [
+   "Si! {name}! {points} puntos para {player}.",
+   "Correcto, {player}! É {name}. {points} puntos."
+  ],
+  "score_line": "O marcador: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Tes {points} puntos.",
+  "winner": "{name} gaña con {points} puntos! Moi ben!",
+  "draw_game": "Empate: {names}, con {points} puntos cada un!",
+  "where": "Imos polo debuxo {number} de {total}.",
+  "help": "Adiviña o que debuxo. Di ríndome para ver a resposta, outra liña para unha pista, ou como vai o marcador.",
+  "teach_where": "Iamos polo paso {step}.",
+  "teach_help": "Di seguinte para continuar, outra vez para oír un paso de novo, ou atrás para o anterior.",
+  "panel_who": "Quen xoga?",
+  "panel_points": "puntos"
+ },
+ "give_up": [
+  "ríndome",
+  "paso",
+  "nin idea",
+  "non o sei",
+  "non sei",
+  "dimo",
+  "amósamo"
+ ],
+ "repeat": [
+  "outra vez",
+  "repite",
+  "dío outra vez",
+  "unha vez máis",
+  "que dixeches"
+ ],
+ "back": [
+  "atrás",
+  "volve atrás",
+  "o anterior",
+  "anterior"
+ ],
+ "quit": [
+  "cancela",
+  "para o xogo",
+  "remata o xogo",
+  "deixa de debuxar"
+ ],
+ "restart": [
+  "comezar de novo",
+  "partida nova",
+  "dende o principio"
+ ],
+ "rules_q": [
+  "amósame as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "more": [
+  "outra liña",
+  "unha liña máis",
+  "máis liñas",
+  "unha pista",
+  "dáme unha pista",
+  "debuxa máis"
+ ],
+ "same_as_last": [
+  "os mesmos ca a última vez",
+  "coma a última vez",
+  "os mesmos",
+  "igual ca a última vez"
+ ],
+ "just_me": [
+  "só eu",
+  "eu só",
+  "eu soa",
+  "ninguén máis",
+  "só un"
+ ],
+ "me": [
+  "eu",
+  "min"
+ ],
+ "filler": [
+  "son",
+  "somos",
+  "xoga",
+  "xogan",
+  "con",
+  "e tamén",
+  "vale",
+  "ok"
+ ],
+ "and_words": [
+  "e",
+  "máis"
+ ],
+ "score_q": [
+  "como vai o marcador",
+  "o marcador",
+  "quen gaña",
+  "quen vai gañando",
+  "os puntos"
+ ],
+ "turn_q": [
+  "a quen lle toca",
+  "quen é o seguinte",
+  "de quen é a quenda"
+ ],
+ "help": [
+  "axuda",
+  "que digo",
+  "como funciona"
+ ],
+ "rules_page": [
+  "Emkay debuxa liña a liña. Adiviña en canto saibas que é.",
+  "Unha resposta errada dá outra liña; unha próxima dá case!",
+  "Canto menos liñas, máis puntos: un por cada liña que non fixo falta, e un pola resposta.",
+  "Con máis xogadores, cada debuxo é a quenda do seguinte. Di un nome coa resposta para darlle os puntos a ese xogador.",
+  "Di ríndome para ver a resposta, outra liña para unha pista, ou como vai o marcador.",
+  "Ensíname a debuxar un gato: Emkay debuxa parte por parte, a de agora en azul, e ti debuxas con el en papel."
+ ]
+}

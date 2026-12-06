@@ -1,0 +1,214 @@
+{
+ "lang": "ca-ES",
+ "title": "Dibuixa i endevina",
+ "names": [
+  "dibuixa i endevina",
+  "joc de dibuixos",
+  "endevina el dibuix"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Què estic dibuixant?",
+   "Què serà?",
+   "Endevines què és?",
+   "Què creus que és?"
+  ],
+  "no": [
+   "No.",
+   "Nop.",
+   "Nooo.",
+   "Gens.",
+   "No, torna-ho a provar.",
+   "Fred.",
+   "Malament."
+  ],
+  "close": [
+   "Gairebé!",
+   "Molt a prop!",
+   "Calent!",
+   "A prop!"
+  ],
+  "right": [
+   "Sí! {name}! {points} punts.",
+   "Correcte! {name}. Guanyes {points} punts.",
+   "Sí, és {name}! {points} punts per a tu."
+  ],
+  "reveal": [
+   "Era: {name}.",
+   "La resposta era: {name}.",
+   "Havia de ser: {name}."
+  ],
+  "voice_line": [
+   "Ara {part}: {shape}.",
+   "Dibuixo {part}: {shape}.",
+   "Aquí va {part}: {shape}."
+  ],
+  "voice_part": [
+   "Ara dibuixo {part}.",
+   "Aquí va {part}."
+  ],
+  "teach_start": [
+   "El dibuix d'avui: {name}. Agafa un llapis i un full. Dibuixo una part cada cop, i tu dibuixes amb mi. Digues un altre cop si vols tornar a sentir un pas.",
+   "Dibuixem! Avui: {name}. Agafa paper i llapis i dibuixa amb mi, part per part."
+  ],
+  "step_first": [
+   "Comencem per {part}: {shape}.",
+   "Primer, {part}: {shape}."
+  ],
+  "step": [
+   "Ara {part}: {shape}.",
+   "Després, {part}: {shape}.",
+   "Dibuixa {part}: {shape}."
+  ],
+  "step_last": [
+   "Per acabar, {part}: {shape}.",
+   "L'última part, {part}: {shape}."
+  ],
+  "step_part": [
+   "Ara dibuixa {part}.",
+   "Després {part}, com al meu dibuix."
+  ],
+  "teach_done": [
+   "Ja està! El dibuix està acabat. Molt bé!",
+   "Fet! Ara tu també l'has dibuixat. Que bonic!"
+  ],
+  "teach_unknown": "Encara no sé dibuixar {thing}. Sé dibuixar, per exemple: {examples}, i molts més.",
+  "what_can": "Sé dibuixar {count} coses: {categories}. Per exemple: {examples}. Digues dibuixa i endevina per jugar, o ensenya'm a dibuixar per dibuixar amb mi.",
+  "finished_solo": [
+   "Era l'últim dibuix. Tens {points} punts en total.",
+   "S'ha acabat el joc. {points} punts! Ben dibuixat per mi, ben endevinat per tu."
+  ],
+  "welcome_back": "Benvingut de nou.",
+  "bye": "La partida està desada. Digues juga a dibuixa i endevina per continuar.",
+  "list": "{items} i {last}",
+  "rules": "Dibuixo línia a línia, i vosaltres endevineu. Com menys línies, més punts.",
+  "setup_ask": "Qui juga? Digueu els vostres noms, per exemple Anna, Pere i jo. O només jo.",
+  "setup_ask_again": "L'última vegada éreu {last}. Digues els mateixos que l'última vegada, o qui juga.",
+  "setup_again": "Digues qui juga, per exemple Anna, Pere i jo. O només jo.",
+  "players_are": "Juguen: {names}.",
+  "me_name": "Tu",
+  "turn": [
+   "{name}, et toca. Què estic dibuixant?",
+   "El teu torn, {name}. Què és?"
+  ],
+  "right_player": [
+   "Sí! {name}! {points} punts per a {player}.",
+   "Correcte, {player}! És {name}. {points} punts."
+  ],
+  "score_line": "El marcador: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Tens {points} punts.",
+  "winner": "{name} guanya amb {points} punts! Molt bé!",
+  "draw_game": "Empat: {names}, amb {points} punts cadascú!",
+  "where": "Som al dibuix {number} de {total}.",
+  "help": "Endevina què dibuixo. Digues em rendeixo per veure la resposta, una altra línia per a una pista, o com va el marcador.",
+  "teach_where": "Érem al pas {step}.",
+  "teach_help": "Digues següent per continuar, un altre cop per tornar a sentir un pas, o enrere per a l'anterior.",
+  "panel_who": "Qui juga?",
+  "panel_points": "punts"
+ },
+ "give_up": [
+  "em rendeixo",
+  "passo",
+  "ni idea",
+  "no ho sé",
+  "no sé",
+  "digues-m'ho",
+  "ensenya-m'ho"
+ ],
+ "repeat": [
+  "un altre cop",
+  "repeteix",
+  "torna-ho a dir",
+  "una altra vegada",
+  "què has dit"
+ ],
+ "back": [
+  "enrere",
+  "torna enrere",
+  "l'anterior",
+  "anterior"
+ ],
+ "quit": [
+  "cancel·la",
+  "atura el joc",
+  "acaba el joc",
+  "deixa de dibuixar"
+ ],
+ "restart": [
+  "tornar a començar",
+  "partida nova",
+  "des del principi"
+ ],
+ "rules_q": [
+  "ensenya'm les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "more": [
+  "una altra línia",
+  "una línia més",
+  "més línies",
+  "una pista",
+  "dona'm una pista",
+  "dibuixa més"
+ ],
+ "same_as_last": [
+  "els mateixos que l'última vegada",
+  "com l'última vegada",
+  "els mateixos",
+  "igual que l'última vegada"
+ ],
+ "just_me": [
+  "només jo",
+  "jo sol",
+  "jo sola",
+  "ningú més",
+  "només un"
+ ],
+ "me": [
+  "jo",
+  "mi"
+ ],
+ "filler": [
+  "són",
+  "som",
+  "juga",
+  "juguen",
+  "amb",
+  "i també",
+  "d'acord",
+  "ok"
+ ],
+ "and_words": [
+  "i",
+  "més"
+ ],
+ "score_q": [
+  "com va el marcador",
+  "el marcador",
+  "qui guanya",
+  "qui va guanyant",
+  "els punts"
+ ],
+ "turn_q": [
+  "a qui li toca",
+  "qui és el següent",
+  "de qui és el torn"
+ ],
+ "help": [
+  "ajuda",
+  "què dic",
+  "com funciona"
+ ],
+ "rules_page": [
+  "L'Emkay dibuixa línia a línia. Endevina-ho tan aviat com sàpigues què és.",
+  "Una resposta errònia dona una altra línia; una de propera dona gairebé!",
+  "Com menys línies, més punts: un per cada línia que no ha calgut, i un per la resposta.",
+  "Amb més jugadors, cada dibuix és el torn del següent. Digues un nom amb la resposta per donar els punts a aquell jugador.",
+  "Digues em rendeixo per veure la resposta, una altra línia per a una pista, o com va el marcador.",
+  "Ensenya'm a dibuixar un gat: l'Emkay dibuixa part per part, la d'ara en blau, i tu dibuixes amb ell en paper."
+ ]
+}

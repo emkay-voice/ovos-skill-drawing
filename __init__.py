@@ -12,200 +12,125 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""
-Drawing: Emkay draws, and you guess - or Emkay teaches you to draw.
+"""Draw and guess, and the drawing teacher.
 
-Two ways to use the same drawings (drawings/*.json, see drawing.py):
+"Play draw and guess" - Emkay asks who plays ("Anna, Peter and me", or
+"just me"), then draws a line at a time, and you guess: "no", "nope",
+"noooo" and one more line, or "close!". Each drawing is the next player's
+turn, and the points are kept by name. "Teach me to draw a cat" - Emkay
+draws one part at a time and says what it is, and you draw along on paper.
 
-- Draw and guess: Emkay draws a line at a time, and you guess. A wrong
-  guess gets "no", "nope", "noooo" and one more line; a guess near it gets
-  "close!". The fewer lines it took, the more points.
-- The drawing teacher: Emkay draws one part at a time and says what it is
-  ("a circle for the head"), and you draw along on paper.
-
-Without a screen both still work: Emkay says what it draws ("I'm drawing
-an oval for the body"), so the game becomes a guessing game of words, and
-the teacher dictates a drawing.
-"""
-
-import functools
+Built on emkay-voice's board-game base (boardgame.py, as Ludo): the game is
+saved after every turn and on your other devices (My Emkay), "stop" saves it
+and "play draw and guess" goes on, the control panel has its page, and the
+picture fits a lying or a standing screen. Nobody saying anything for a
+while gives one more line - or, in a lesson, the next step. Made for Emkay,
+works on any OpenVoiceOS."""
+import json
 import random
-import threading
 
 from ovos_bus_client.message import Message
-from ovos_bus_client.session import SessionManager
-from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType, PlayerState, Playlist
-from ovos_workshop.decorators import intent_handler, ocp_featured_media, ocp_search
-from ovos_workshop.skills.converse import ConversationalSkill
-from ovos_workshop.skills.common_play import OVOSCommonPlaybackSkill
+from ovos_workshop.decorators import intent_handler
 
-from .asking import Asking
+from .boardgame import BoardGameSkill
 from . import drawing as D
-from .screen import Screen, page, dots, GREEN, BLUE
+from .engine import Game, new_guess, new_teach
+from .picture import BG, compose
 
-DEFAULT_ROUND = 5
-REMEMBER = 60          # drawings remembered, so the next games bring others
-SILENCES = 3           # silent listening windows in a row that end a game
-RELEASE_AFTER = 8      # seconds the last picture stays up
-ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png"
+IDLE = "drawing.idle"
+REMEMBER = 60
 
 
-class Stopped(Exception):
-    """Raised inside a game or lesson once "stop" was requested."""
-
-
-class Abandoned(Exception):
-    """Raised when nobody answers any more."""
-
-
-def _session_id(message):
-    try:
-        return SessionManager.get(message).session_id
-    except Exception:
-        return "default"
-
-
-def stoppable(handler):
-    """While the handler runs, can_stop() is True for its session, and a stop
-    for that session ends it (as in emkay-voice's quiz skills)."""
-    @functools.wraps(handler)
-    def wrapper(self, message, *args):
-        sid = _session_id(message)
-        state = self._stop_state()
-        state["active"].add(sid)
-        state["requested"].discard(sid)
-        state["local"].sid = sid
-        state["local"].message = message
-        try:
-            return handler(self, message, *args)
-        except Stopped:
-            self.log.info(f"stopped in session {sid}")
-        except Abandoned:
-            self.speak_dialog("no_answer")
-        finally:
-            screen = self.__dict__.get("_screen")
-            if screen is not None:
-                screen.end(0 if sid in state["requested"] else RELEASE_AFTER)
-            state["active"].discard(sid)
-            state["requested"].discard(sid)
-            state["local"].sid = None
-            state["local"].message = None
-            self.leave()
-    return wrapper
-
-
-def _on(value):
-    """A setting that is on: True, or "true" as the control panel writes it."""
-    return value is True or str(value).strip().lower() in ("true", "1", "yes", "on")
-
-
-def _join(items, word):
-    items = list(items)
-    return items[0] if len(items) == 1 else f"{', '.join(items[:-1])} {word} {items[-1]}"
-
-
-class DrawingSkill(Asking, ConversationalSkill, OVOSCommonPlaybackSkill):
-    """A common play skill too, so "let's play draw and guess" comes here
-    through OCP's search, as a game, instead of being swallowed by OCP."""
+class DrawingSkill(BoardGameSkill):
+    WORDS = "game.json"
+    VOC = "draw_skill"
+    BUS = "drawing"
+    URI = "drawing:game"
+    ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png"
+    BACKGROUND = BG
+    DEFAULTS = {"pictures": True, "layout": "auto", "drawings_per_player": 3, "drawings_per_round": 5,
+                "describe_lines": False, "seconds_per_line": 12, "seconds_per_step": 30}
 
     def __init__(self, *args, **kwargs):
-        kwargs.setdefault("supported_media", list(MediaType))
-        kwargs.setdefault("skill_voc_filename", "draw_skill")
-        kwargs.setdefault("skill_icon", ICON)
-        super().__init__(*args, playback_handler=self._ocp_play, **kwargs)
+        self._mode = "guess"           # what the next start is: "guess" or "teach"
+        self._lesson = None            # the drawing a lesson asked for
+        super().__init__(*args, **kwargs)
 
-    def initialize(self):
-        self._recent = []
+    # -- what the game is ---------------------------------------------------------------
 
-    # ------------------------------------------------------------------
-    # stop
-    # ------------------------------------------------------------------
-
-    def _stop_state(self):
-        state = self.__dict__.get("_stop_state_data")
-        if state is None:
-            state = {"active": set(), "requested": set(), "local": threading.local()}
-            self.__dict__["_stop_state_data"] = state
-        return state
-
-    def _raise_if_stopped(self):
-        state = self._stop_state()
-        sid = getattr(state["local"], "sid", None)
-        if sid is not None and sid in state["requested"]:
-            raise Stopped()
-
-    def can_stop(self, message) -> bool:
-        return _session_id(message) in self._stop_state()["active"]
-
-    def stop_session(self, session) -> bool:
-        state = self._stop_state()
-        if session.session_id in state["active"]:
-            state["requested"].add(session.session_id)
-            self.wake(session.session_id)
-            return True
-        return False
-
-    def stop(self):
-        state = self._stop_state()
-        state["requested"].update(state["active"])
-        self.wake()
-
-    # ------------------------------------------------------------------
-    # small helpers
-    # ------------------------------------------------------------------
-
-    def _listen(self, dialog="", data=None, num_retries=0):
-        """What was said next (None for silence); ends on stop and "cancel"."""
-        self._raise_if_stopped()
-        message = getattr(self._stop_state()["local"], "message", None) or Message("")
-        said = self.listen_for_answer(dialog=dialog, data=data, num_retries=num_retries, message=message)
-        self._raise_if_stopped()
-        if said and self._voc(said, "cancel"):
-            raise Stopped()
-        return said
-
-    def _voc(self, text, name):
+    def _number(self, key, low=1, high=20):
         try:
-            return bool(self.voc_match(text, name))
+            return max(low, min(int(self.setting(key)), high))
+        except (TypeError, ValueError):
+            return self.DEFAULTS[key]
+
+    def _on(self, key):
+        value = self.setting(key)
+        return value is True or str(value).strip().lower() in ("true", "1", "yes", "on")
+
+    def new_game(self, utterance=""):
+        if self._mode == "teach":
+            return new_teach(self._lesson)
+        return new_guess(self.lang, self._number("drawings_per_player"), self._number("drawings_per_round"),
+                         self._category(utterance), self.settings.get("recent") or [])
+
+    def make_game(self, g):
+        game = Game(g, self._words(), self.lang)
+        remembered = self.settings.get("players")
+        game.remembered = remembered if isinstance(remembered, list) and len(remembered) >= 2 else None
+        try:
+            screen = bool(self.gui.connected)
         except Exception:
-            return False
+            screen = False
+        game.voice = not (screen and self._on("pictures")) or self._on("describe_lines")
+        return game
 
-    def _dialog(self, name, data=None):
-        return self.resources.load_dialog_file(name, data or {})[0]
+    def picture(self, game, portrait):
+        return compose(game.g, game.words, self.lang, portrait)
 
-    def _say(self, name, data=None):
-        self._raise_if_stopped()
-        self.speak_dialog(name, data or {}, wait=True)
+    def panel_status(self, g):
+        if g.get("mode") == "teach":
+            return {"players": "–", "drawing": D.name(g["drawing"], self.lang)}
+        players = ", ".join(f"{p} ({s})" for p, s in g.get("scores", {}).items() if p) or "–"
+        return {"players": players, "drawing": f'{min(g["at"] + 1, g["total"])} / {g["total"]}'}
 
-    @property
-    def screen(self):
-        return self.__dict__.get("_screen") or Screen()
+    def resumable(self, g):
+        return super().resumable(g) and g.get("mode") == self._mode and \
+            (self._mode != "teach" or self._lesson in (None, g.get("drawing")))
 
-    def _new_screen(self):
-        self._screen = Screen(self)
-        return self._screen
+    # -- saving: a game and a lesson each have their own place ---------------------------
 
-    def _round_length(self):
-        try:
-            n = int(self.settings.get("drawings_per_round", DEFAULT_ROUND))
-        except (TypeError, ValueError, AttributeError):
-            n = DEFAULT_ROUND
-        return max(1, min(n, 20))
+    def _save_path(self):
+        return super()._save_path().with_name(f"{self._mode}.json")
 
-    def _describe(self):
-        """Say what is drawn: always without a screen, or when the setting asks."""
-        return not self.screen.on or _on(self.settings.get("describe_lines", False))
+    def save(self):
+        if not self.game:
+            return
+        self._save_path().write_text(json.dumps(self.game.g), encoding="utf-8")
+        self.bus.emit(Message("ovos.sync.set", {"ns": self.skill_id, "key": self._mode, "value": self.game.g}))
+        g = self.game.g
+        if g.get("mode") == "guess" and not g.get("setup"):
+            if len(g["players"]) >= 2 and self.settings.get("players") != g["players"]:
+                self.settings["players"] = list(g["players"])
+            recent = list(self.settings.get("recent") or [])
+            done = g["queue"][:g["at"] + 1]
+            if not set(done) <= set(recent):
+                self.settings["recent"] = ([i for i in recent if i not in done] + done)[-REMEMBER:]
 
-    def _stroke_words(self, stroke):
-        return {"shape": D.shape_name(stroke, self.lang), "part": D.part_name(stroke["part"], self.lang)}
+    def forget_save(self):
+        self._save_path().unlink(missing_ok=True)
+        self.bus.emit(Message("ovos.sync.set", {"ns": self.skill_id, "key": self._mode, "value": None}))
 
-    def _name(self, drawing_id):
-        n = D.name(drawing_id, self.lang)
-        return n[:1].upper() + n[1:]
+    def synced_game(self):
+        answer = self.bus.wait_for_response(Message("ovos.sync.get", {"ns": self.skill_id, "key": self._mode}),
+                                            "ovos.sync.get.response", timeout=1.5)
+        value = answer.data.get("value") if answer else None
+        return value if self.resumable(value) else None
+
+    # -- starting: a game or a lesson ----------------------------------------------------
 
     def _category(self, text):
-        """The category named in text - the longest name wins, so "famous
-        places" is landmarks and not places."""
+        """The category named in text - the longest name wins ("famous places")."""
         best, length = None, 0
         for c in D.index():
             for w in D._list(D.words(self.lang).get(f"category.{c}")):
@@ -213,206 +138,123 @@ class DrawingSkill(Asking, ConversationalSkill, OVOSCommonPlaybackSkill):
                     best, length = c, len(w)
         return best
 
-    def _category_name(self, c):
-        return (D._list(D.words(self.lang).get(f"category.{c}")) or [c])[0]
-
-    def _examples(self, n=3):
-        ids = random.sample(D.playable(self.lang), min(n, len(D.playable(self.lang))))
-        return _join([D.name(i, self.lang) for i in ids], self._dialog("and"))
-
-    # ------------------------------------------------------------------
-    # draw and guess
-    # ------------------------------------------------------------------
-
-    def _guess_one(self, drawing_id, number, total):
-        """One drawing, a line at a time, until it is guessed. Returns the
-        points: one for every line that was not needed, and one for the guess."""
-        dr = D.load(drawing_id)
-        strokes = dr["strokes"]
-        n = len(strokes)
-        name = self._name(drawing_id)
-        top = dots(number, total)
-        shown, silent, last_try = 0, 0, False
-        prompt = "what_is_it"
-        while True:
-            if shown < n:
-                shown += 1
-                self.screen.show(page(dr, shown, top=top, animate_last=True))
-                if self._describe():
-                    words = self._stroke_words(strokes[shown - 1])
-                    self._say("voice_line" if words["shape"] else "voice_part", words)
-            said = self._listen(prompt)
-            prompt = ""
-            if said is None:
-                silent += 1
-                if silent >= SILENCES:
-                    raise Abandoned()
-                if shown >= n:
-                    break  # all of it is drawn, and nobody knows
-                continue
-            silent = 0
-            if self._voc(said, "give_up"):
-                break
-            verdict = D.judge(drawing_id, said, self.lang)
-            if verdict == "right":
-                points = n - shown + 1
-                self.screen.show(page(dr, None, caption=name, caption_colour=GREEN, top=top))
-                self._say("right", {"name": name, "points": points})
-                return points
-            if shown >= n:
-                if verdict == "close" and not last_try:
-                    prompt, last_try = "close", True
-                    continue
-                self._say("no")
-                break
-            prompt = "close" if verdict == "close" else "no"
-        self.screen.show(page(dr, None, caption=name, top=top))
-        self._say("reveal", {"name": name})
-        return 0
-
-    def _play(self, category=None):
-        total = self._round_length()
-        self._new_screen()
-        if category:
-            self._say("start_category", {"count": total, "category": self._category_name(category)})
-        else:
-            self._say("start", {"count": total})
-        if not self.screen.on:
-            self._say("start_no_screen")
-        points = 0
-        for number in range(total):
-            drawing_id = D.pick(self.lang, category, self._recent)
-            if drawing_id is None:
-                break
-            self._recent = (self._recent + [drawing_id])[-REMEMBER:]
-            if number:
-                self._say("next_drawing")
-            points += self._guess_one(drawing_id, number, total)
-        self._say("finished", {"points": points})
-
-    @intent_handler("play.intent")
-    @stoppable
-    def handle_play(self, message):
-        self._play()
-
-    @intent_handler("play_category.intent")
-    @stoppable
-    def handle_play_category(self, message):
-        said = message.data.get("category") or message.data.get("utterance", "")
-        category = self._category(said)
-        if category is None:
-            names = [self._category_name(c) for c in D.index()]
-            self.speak_dialog("category_not_understood", {
-                "category": message.data.get("category", ""), "categories": _join(names, self._dialog("or"))})
-            return
-        self._play(category)
-
-    # ------------------------------------------------------------------
-    # the drawing teacher
-    # ------------------------------------------------------------------
-
     def _find(self, thing):
         """The drawing a name means ("a dog", "the Eiffel tower"), or None."""
-        if not thing:
-            return None
-        hits = [i for i in D.playable(self.lang) if D.judge(i, thing, self.lang) == "right"]
+        hits = [i for i in D.playable(self.lang) if thing and D.judge(i, thing, self.lang) == "right"]
         if not hits:
             return None
-        # the one whose name is closest to what was said
         said = D.normalize(thing)
         return min(hits, key=lambda i: min(abs(len(D.normalize(n)) - len(said)) for n in D.names(i, self.lang)))
 
-    def _teach(self, drawing_id):
-        dr = D.load(drawing_id)
-        strokes = dr["strokes"]
-        self._new_screen()
-        self.screen.show(page(dr, 0))
-        self._say("teach_start", {"name": D.name(drawing_id, self.lang)})
-        k = 0
-        while k < len(strokes):
-            self.screen.show(page(dr, k + 1, animate_last=True, highlight_last=True,
-                                  caption=f"{k + 1} / {len(strokes)}", caption_colour=BLUE))
-            words = self._stroke_words(strokes[k])
-            if not words["shape"]:
-                dialog = "teach_step_part"
-            elif k == 0:
-                dialog = "teach_step_first"
-            elif k == len(strokes) - 1:
-                dialog = "teach_step_last"
-            else:
-                dialog = "teach_step"
-            said = self._listen(dialog, words)
-            if said and self._voc(said, "repeat"):
-                continue
-            if said and self._voc(said, "back") and k > 0:
-                k -= 1
-                continue
-            k += 1
-        self.screen.show(page(dr, None, caption=self._name(drawing_id)))
-        self._say("teach_done", {"name": D.name(drawing_id, self.lang)})
+    def _examples(self, n=3):
+        ids = random.sample(D.playable(self.lang), min(n, len(D.playable(self.lang))))
+        return Game({}, self._words(), self.lang).listing(D.name(i, self.lang) for i in ids)
+
+    @intent_handler("play.intent")
+    def handle_play(self, message):
+        """"Play draw and guess", "start draw and guess over"."""
+        utterance = message.data.get("utterance", "")
+        self._mode = "guess"
+        self.start(fresh=self.match(utterance, "restart"), utterance=utterance)
+
+    @intent_handler("play_category.intent")
+    def handle_play_category(self, message):
+        """"Draw and guess with animals": a new game of that category."""
+        self._mode = "guess"
+        self.start(fresh=True, utterance=message.data.get("utterance", ""))
 
     @intent_handler("teach.intent")
-    @stoppable
     def handle_teach(self, message):
-        self._teach_request(message)
+        """"Teach me to draw": the lesson that was stopped, or an easy drawing."""
+        self._mode, self._lesson = "teach", None
+        saved = self.load_game() or self.synced_game()
+        if self.resumable(saved):
+            self.start()
+            return
+        self._lesson = D.pick(self.lang, recent=self.settings.get("recent") or [], level=1)
+        self.start(fresh=True)
 
     @intent_handler("teach_thing.intent")
-    @stoppable
     def handle_teach_thing(self, message):
-        self._teach_request(message)
-
-    def _teach_request(self, message):
-        thing = message.data.get("thing")
-        drawing_id = self._find(thing) if thing else D.pick(self.lang, recent=self._recent, level=1)
-        if drawing_id is None:
-            self.speak_dialog("teach_unknown", {"thing": thing or "", "examples": self._examples()})
+        """"Teach me to draw a cat"."""
+        thing = message.data.get("thing") or ""
+        found = self._find(thing)
+        if not found:
+            self.speak(self.say("teach_unknown", thing=thing, examples=self._examples()))
             return
-        self._recent = (self._recent + [drawing_id])[-REMEMBER:]
-        self._teach(drawing_id)
+        self._mode = "teach"
+        saved = self.load_game()
+        self._lesson = found
+        self.start(fresh=not saved or saved.get("drawing") != found)
 
     @intent_handler("what_can.intent")
     def handle_what_can(self, message):
-        names = [self._category_name(c) for c in D.index() if c != "emkay"]
-        self.speak_dialog("what_can", {"count": len(D.playable(self.lang)),
-                                       "categories": _join(names, self._dialog("and")),
-                                       "examples": self._examples()})
-
-    # ------------------------------------------------------------------
-    # OCP: "play draw and guess", "lad os spille tegn og gæt"
-    # ------------------------------------------------------------------
-
-    def _title(self):
-        return (self.__dict__.get("skill_aliases") or ["Draw and guess"])[0]
-
-    def _entry(self, confidence):
-        return MediaEntry(uri="drawing:play", title=self._title(), image=ICON, skill_icon=ICON,
-                          playback=PlaybackType.SKILL, media_type=MediaType.GAME, match_confidence=confidence)
-
-    @ocp_search()
-    def search_drawing(self, phrase, media_type=MediaType.GENERIC):
-        if not self._voc(phrase, "draw_skill"):
-            return []
-        return [self._entry(100 if media_type in (MediaType.GAME, MediaType.GENERIC) else 80)]
-
-    @ocp_featured_media()
-    def featured_drawing(self):
-        playlist = Playlist(title=self._title(), image=ICON, skill_icon=ICON,
-                            playback=PlaybackType.SKILL, media_type=MediaType.GAME, match_confidence=100)
-        playlist.add_entry(self._entry(100))
-        return playlist
+        game = Game({}, self._words(), self.lang)
+        names = [D._list(D.words(self.lang).get(f"category.{c}"))[0] for c in D.index() if c != "emkay"]
+        self.speak(self.say("what_can", count=len(D.playable(self.lang)), categories=game.listing(names),
+                            examples=self._examples()))
 
     def _ocp_play(self, message=None):
-        threading.Thread(target=self._ocp_thread, args=(message or Message(""),), daemon=True).start()
+        self._mode = "guess"
+        super()._ocp_play(message)
 
-    def _ocp_thread(self, message):
+    # -- turns, and nobody saying anything ----------------------------------------------
+
+    def start(self, fresh=False, utterance=""):
+        super().start(fresh=fresh, utterance=utterance)
+        self._wait()
+
+    def play_turn(self, utterance):
+        self._cancel_wait()
+        super().play_turn(utterance)
+        self._wait()
+
+    def _wait(self):
+        """When nobody says anything: one more line, or the next step."""
+        self._cancel_wait()
+        if not self.game:
+            return
+        g = self.game.g
+        if g.get("mode") == "teach":
+            seconds = self._number("seconds_per_step", 5, 600)
+        elif g.get("pause"):
+            seconds = 4
+        else:
+            seconds = self._number("seconds_per_line", 5, 600)
         try:
-            self._ocp_game(message)
-        finally:
-            playing = getattr(self, "_playing", None)
-            if playing is not None and playing.is_set():
-                playing.clear()
-                self.bus.emit(Message("ovos.common_play.player.state", {"state": PlayerState.STOPPED}))
+            self.schedule_event(self.handle_idle, seconds, name=IDLE)
+        except Exception as e:  # no scheduler: then "one more line" by voice
+            self.log.debug(f"no idle timer: {e}")
 
-    @stoppable
-    def _ocp_game(self, message):
-        self._play()
+    def _cancel_wait(self):
+        try:
+            self.cancel_scheduled_event(IDLE)
+        except Exception:
+            pass
+
+    def handle_idle(self, message=None):
+        game = self.game
+        if not game:
+            return
+        game.words = self._words()
+        answer = game.idle()
+        self._show()
+        if game.g.get("over"):
+            self.forget_save()
+            self.speak(answer)
+            self.game = None
+            self._leave()
+            self._ocp_stopped()
+            return
+        self.save()
+        self.speak(answer, expect_response=True)
+        self._keep_active()
+        self._wait()
+
+    def end(self):
+        self._cancel_wait()
+        super().end()
+
+    def stop(self):
+        self._cancel_wait()
+        return super().stop()

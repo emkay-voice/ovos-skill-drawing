@@ -1,0 +1,134 @@
+{
+ "controlpanel": 1,
+ "id": "drawing",
+ "title": "drawing.title",
+ "group": "everyday",
+ "order": 77,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.drawing.",
+ "blocks": [
+  {
+   "type": "status",
+   "heading": "drawing.game",
+   "query": "ovos.drawing.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "drawing.none",
+     "when": "!saved"
+    },
+    {
+     "text": "drawing.playing",
+     "when": "playing"
+    },
+    {
+     "label": "drawing.players",
+     "value": "{players}",
+     "when": "saved"
+    },
+    {
+     "label": "drawing.drawing",
+     "value": "{drawing}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "drawing.play",
+     "send": "ovos.drawing.start",
+     "done": "drawing.started",
+     "when": "!playing"
+    },
+    {
+     "label": "drawing.reset",
+     "send": "ovos.drawing.reset",
+     "done": "drawing.was_reset",
+     "when": "saved",
+     "confirm": "drawing.confirm_reset"
+    },
+    {
+     "label": "drawing.stop",
+     "send": "ovos.drawing.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "drawing.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "drawing.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "drawing.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "drawing.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "drawing.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "drawing.layout_landscape"
+      }
+     ]
+    },
+    {
+     "name": "drawings_per_player",
+     "label": "drawing.per_player",
+     "type": "number",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "step": 1
+    },
+    {
+     "name": "drawings_per_round",
+     "label": "drawing.per_round",
+     "type": "number",
+     "default": 5,
+     "min": 1,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "name": "describe_lines",
+     "label": "drawing.describe",
+     "type": "checkbox",
+     "default": false
+    },
+    {
+     "name": "seconds_per_line",
+     "label": "drawing.seconds_line",
+     "type": "number",
+     "default": 12,
+     "min": 5,
+     "max": 60,
+     "step": 1
+    },
+    {
+     "name": "seconds_per_step",
+     "label": "drawing.seconds_step",
+     "type": "number",
+     "default": 30,
+     "min": 5,
+     "max": 120,
+     "step": 5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "lang": "fr-FR",
+ "title": "Dessine et devine",
+ "names": [
+  "dessine et devine",
+  "jeu de dessin",
+  "devine le dessin"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Qu'est-ce que je dessine ?",
+   "Qu'est-ce que ça va être ?",
+   "Tu devines ce que c'est ?",
+   "À ton avis, c'est quoi ?"
+  ],
+  "no": [
+   "Non.",
+   "Nope.",
+   "Nooon.",
+   "Pas du tout.",
+   "Non, essaie encore.",
+   "Froid.",
+   "Raté."
+  ],
+  "close": [
+   "Presque !",
+   "Tout près !",
+   "Chaud !",
+   "Pas loin !"
+  ],
+  "right": [
+   "Oui ! {name} ! {points} points.",
+   "Bravo ! {name}. Tu gagnes {points} points.",
+   "Oui, c'est {name} ! {points} points pour toi."
+  ],
+  "reveal": [
+   "C'était : {name}.",
+   "La réponse était : {name}.",
+   "C'était censé être : {name}."
+  ],
+  "voice_line": [
+   "Je dessine {shape} pour {part}.",
+   "Maintenant {shape} pour {part}.",
+   "Voici {shape} pour {part}."
+  ],
+  "voice_part": [
+   "Maintenant je dessine {part}.",
+   "Voici {part}."
+  ],
+  "teach_start": [
+   "Le dessin du jour : {name}. Prends un crayon et une feuille. Je dessine une partie à la fois, et tu dessines avec moi. Dis encore si tu veux réentendre une étape.",
+   "Dessinons ! Aujourd'hui : {name}. Prends papier et crayon, et dessine avec moi, une partie à la fois."
+  ],
+  "step_first": [
+   "Commence par {shape} pour {part}.",
+   "D'abord, {shape} pour {part}."
+  ],
+  "step": [
+   "Maintenant {shape} pour {part}.",
+   "Ensuite {shape} pour {part}.",
+   "Dessine {shape} pour {part}."
+  ],
+  "step_last": [
+   "Enfin, {shape} pour {part}.",
+   "La dernière partie : {shape} pour {part}."
+  ],
+  "step_part": [
+   "Dessine maintenant {part}.",
+   "Ensuite {part}, comme sur mon dessin."
+  ],
+  "teach_done": [
+   "Voilà ! Le dessin est fini. Bravo !",
+   "Terminé ! Maintenant tu l'as dessiné toi aussi. Joli !"
+  ],
+  "teach_unknown": "Je ne sais pas encore dessiner {thing}. Je sais dessiner par exemple : {examples}, et bien d'autres.",
+  "what_can": "Je sais dessiner {count} choses : {categories}. Par exemple : {examples}. Dis dessine et devine pour jouer, ou apprends-moi à dessiner pour dessiner avec moi.",
+  "finished_solo": [
+   "C'était le dernier dessin. Tu as {points} points en tout.",
+   "Le jeu est fini. {points} points ! Bien dessiné par moi, bien deviné par toi."
+  ],
+  "welcome_back": "Bon retour.",
+  "bye": "La partie est enregistrée. Dis joue à dessine et devine pour continuer.",
+  "list": "{items} et {last}",
+  "rules": "Je dessine trait par trait, et vous devinez. Moins il faut de traits, plus il y a de points.",
+  "setup_ask": "Qui joue ? Dites vos prénoms, par exemple Anna, Pierre et moi. Ou juste moi.",
+  "setup_ask_again": "La dernière fois, c'étaient {last}. Dis comme la dernière fois, ou qui joue.",
+  "setup_again": "Dis qui joue, par exemple Anna, Pierre et moi. Ou juste moi.",
+  "players_are": "Joueurs : {names}.",
+  "me_name": "Toi",
+  "turn": [
+   "{name}, à toi. Qu'est-ce que je dessine ?",
+   "À ton tour, {name}. Qu'est-ce que c'est ?"
+  ],
+  "right_player": [
+   "Oui ! {name} ! {points} points pour {player}.",
+   "Bravo, {player} ! C'est {name}. {points} points."
+  ],
+  "score_line": "Le score : {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Tu as {points} points.",
+  "winner": "{name} gagne avec {points} points ! Bien deviné !",
+  "draw_game": "Égalité : {names}, avec {points} points chacun !",
+  "where": "On en est au dessin {number} sur {total}.",
+  "help": "Devine ce que je dessine. Dis j'abandonne pour voir la réponse, encore un trait pour un indice, ou quel est le score.",
+  "teach_where": "On en était à l'étape {step}.",
+  "teach_help": "Dis suivant pour continuer, encore pour réentendre une étape, ou retour pour la précédente.",
+  "panel_who": "Qui joue ?",
+  "panel_points": "points"
+ },
+ "give_up": [
+  "j'abandonne",
+  "je donne ma langue au chat",
+  "je passe",
+  "aucune idée",
+  "je ne sais pas",
+  "sais pas",
+  "dis le moi",
+  "montre moi"
+ ],
+ "repeat": [
+  "encore",
+  "répète",
+  "redis le",
+  "encore une fois",
+  "qu'est ce que tu as dit"
+ ],
+ "back": [
+  "retour",
+  "reviens en arrière",
+  "le précédent",
+  "précédent"
+ ],
+ "quit": [
+  "annule",
+  "arrête le jeu",
+  "fin du jeu",
+  "arrête de dessiner"
+ ],
+ "restart": [
+  "recommencer",
+  "nouvelle partie",
+  "depuis le début"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "more": [
+  "encore un trait",
+  "un trait de plus",
+  "plus de traits",
+  "un indice",
+  "donne moi un indice",
+  "dessine plus"
+ ],
+ "same_as_last": [
+  "comme la dernière fois",
+  "les mêmes",
+  "pareil que la dernière fois",
+  "les mêmes joueurs"
+ ],
+ "just_me": [
+  "juste moi",
+  "moi seul",
+  "moi tout seul",
+  "personne d'autre",
+  "un seul"
+ ],
+ "me": [
+  "moi",
+  "je"
+ ],
+ "filler": [
+  "c'est",
+  "ce sont",
+  "on est",
+  "nous sommes",
+  "joue",
+  "jouent",
+  "avec",
+  "et aussi",
+  "ok",
+  "d'accord"
+ ],
+ "and_words": [
+  "et",
+  "plus"
+ ],
+ "score_q": [
+  "quel est le score",
+  "le score",
+  "qui gagne",
+  "qui mène",
+  "les points"
+ ],
+ "turn_q": [
+  "c'est à qui",
+  "à qui le tour",
+  "qui est le suivant"
+ ],
+ "help": [
+  "aide",
+  "qu'est ce que je dis",
+  "comment ça marche"
+ ],
+ "rules_page": [
+  "Emkay dessine trait par trait. Devine dès que tu sais ce que c'est.",
+  "Une mauvaise réponse donne un trait de plus ; une réponse proche donne presque !",
+  "Moins il faut de traits, plus il y a de points : un pour chaque trait inutile, et un pour la réponse.",
+  "À plusieurs, chaque dessin est le tour du joueur suivant. Dis un prénom avec ta réponse pour donner les points à ce joueur.",
+  "Dis j'abandonne pour voir la réponse, encore un trait pour un indice, ou quel est le score.",
+  "Apprends-moi à dessiner un chat : Emkay dessine une partie à la fois, celle du moment en bleu, et tu dessines avec lui sur papier."
+ ]
+}
