@@ -94,6 +94,11 @@ def stoppable(handler):
     return wrapper
 
 
+def _on(value):
+    """A setting that is on: True, or "true" as the control panel writes it."""
+    return value is True or str(value).strip().lower() in ("true", "1", "yes", "on")
+
+
 def _join(items, word):
     items = list(items)
     return items[0] if len(items) == 1 else f"{', '.join(items[:-1])} {word} {items[-1]}"
@@ -189,7 +194,7 @@ class DrawingSkill(Asking, ConversationalSkill, OVOSCommonPlaybackSkill):
 
     def _describe(self):
         """Say what is drawn: always without a screen, or when the setting asks."""
-        return not self.screen.on or bool(self.settings.get("describe_lines", False))
+        return not self.screen.on or _on(self.settings.get("describe_lines", False))
 
     def _stroke_words(self, stroke):
         return {"shape": D.shape_name(stroke, self.lang), "part": D.part_name(stroke["part"], self.lang)}

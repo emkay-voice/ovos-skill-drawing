@@ -88,7 +88,7 @@ class Screen:
         self._shown = False
         self._ended = False
         try:
-            if skill is not None and skill.settings.get("show_pictures", True):
+            if skill is not None and str(skill.settings.get("show_pictures", True)).strip().lower() not in ("false", "0", "no", "off"):
                 self.on = bool(skill.gui.connected)
         except Exception:
             self.on = False

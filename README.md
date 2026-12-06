@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#8E44AD' width='50' height='50' style='vertical-align:bottom'/> Draw and Guess
+# <img src='icon.png' card_color='#D35400' width='50' height='50' style='vertical-align:bottom'/> Draw and Guess
 
 Emkay draws, and you guess - or Emkay teaches you to draw. Over 200
 drawings of animals, food, things at home, vehicles, nature, buildings,
@@ -24,6 +24,18 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 "lad os spille tegn og gæt"              (Danish)
 "lær mig at tegne en hund"              (Danish)
 ```
+
+## Settings
+
+| Setting | Default | |
+|---|---|---|
+| `drawings_per_round` | 5 | How many drawings a game has (1 to 20) |
+| `show_pictures` | on | Draw on the screen |
+| `describe_lines` | off | Also say what is drawn when there is a screen |
+
+## Languages
+
+English and Danish, written by hand. More will come through OVOS Localize.
 
 ## Draw and guess
 
@@ -94,20 +106,15 @@ All drawings are on sheets in `docs/` - [animals](docs/sheet-animals.svg),
 They are our own, drawn with `tools/draw.py` - see
 [DEVELOPMENT.md](DEVELOPMENT.md) to add one.
 
-## Settings
+## Category
 
-| Setting | Default | |
-|---|---|---|
-| `drawings_per_round` | 5 | How many drawings a game has (1 to 20) |
-| `show_pictures` | on | Draw on the screen |
-| `describe_lines` | off | Also say what is drawn when there is a screen |
+**Entertainment**
 
-## Languages
+## Tags
 
-English and Danish, written by hand. More will come through OVOS Localize.
+#game #drawing #draw-and-guess #teacher #kids #family #emkay
 
 ## License
 
-Apache-2.0. The drawings are our own and under the same license.
-
-Made by [emkay-voice](https://github.com/emkay-voice).
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+The drawings are our own, drawn with `tools/draw.py`, under the same license.

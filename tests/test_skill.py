@@ -113,3 +113,14 @@ def test_dialogs_have_the_same_slots(lang):
         assert mine == theirs, (lang, f.name)
     for f in en.iterdir():
         assert (other / f.name).exists(), (lang, f.name)
+
+
+def test_settings_as_the_control_panel_writes_them(make):
+    """settingsmeta.json's values come back as strings: "false" is off."""
+    s = make(answers=["dog"], settings={"describe_lines": "false", "show_pictures": "true"})
+    s._new_screen()
+    assert s.screen.on
+    s._guess_one("dog", 0, 1)
+    assert "voice_line" not in names_said(s)
+    s = make(settings={"show_pictures": "false"})
+    assert not s._new_screen().on

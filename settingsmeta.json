@@ -1,0 +1,29 @@
+{
+  "skillMetadata": {
+    "sections": [
+      {
+        "name": "Draw and guess",
+        "fields": [
+          {
+            "name": "drawings_per_round",
+            "type": "number",
+            "label": "Drawings in a game (1 to 20)",
+            "value": "5"
+          },
+          {
+            "name": "show_pictures",
+            "type": "checkbox",
+            "label": "Draw on the screen",
+            "value": "true"
+          },
+          {
+            "name": "describe_lines",
+            "type": "checkbox",
+            "label": "Also say what is drawn when there is a screen",
+            "value": "false"
+          }
+        ]
+      }
+    ]
+  }
+}
