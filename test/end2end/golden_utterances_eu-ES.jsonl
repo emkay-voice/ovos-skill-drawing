@@ -1,0 +1,28 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "jolas dezagun marraztu eta asmatu", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "jolastu marraztu eta asmatu", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hasi marraztu eta asmatu", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marraztu eta asmatu", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "asmatu marrazkia", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "asma ditzagun marrazkiak", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marraztu zerbait eta nik asmatuko dut", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marrazki joko bat jolastu", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "asmatu zer marrazten dudan", "lang": "eu-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marraztu eta asmatu animaliak", "lang": "eu-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "jolastu marraztu eta asmatu animaliak", "lang": "eu-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "asma ditzagun animaliak", "lang": "eu-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "asmatu animaliak marrazkiak", "lang": "eu-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "irakatsi marrazten", "lang": "eu-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "eman marrazketa klase bat", "lang": "eu-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marrazketa klasea", "lang": "eu-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marrazten ikasi nahi dut", "lang": "eu-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marrazten irakatsiko didazu", "lang": "eu-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marraztu dezagun elkarrekin", "lang": "eu-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marraztu nirekin", "lang": "eu-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "irakatsi katu marrazten", "lang": "eu-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "nola marrazten da katu", "lang": "eu-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "nola marraztu katu", "lang": "eu-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "erakutsi nola marraztu katu", "lang": "eu-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "marraztu dezagun katu", "lang": "eu-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zer marraztu dezakezu", "lang": "eu-ES", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zein marrazki dakizkizu", "lang": "eu-ES", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zer irakats diezadakezu marrazten", "lang": "eu-ES", "intent_label": "what_can.intent"}

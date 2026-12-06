@@ -103,7 +103,14 @@ def test_category_from_words(make):
     assert s._category("kendte steder") == "landmarks"
 
 
-@pytest.mark.parametrize("lang", ["en-US", "da-DK"])
+LANGS = sorted(p.name for p in (ROOT / "locale").iterdir() if p.is_dir())
+
+
+def test_every_emkay_language():
+    assert len(LANGS) == 14
+
+
+@pytest.mark.parametrize("lang", LANGS)
 def test_dialogs_have_the_same_slots(lang):
     en = ROOT / "locale" / "en-US"
     other = ROOT / "locale" / lang
@@ -124,3 +131,17 @@ def test_settings_as_the_control_panel_writes_them(make):
     assert "voice_line" not in names_said(s)
     s = make(settings={"show_pictures": "false"})
     assert not s._new_screen().on
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_teacher_finds_a_cat_in_every_language(make, lang):
+    """The {thing} of the golden utterances is a real drawing."""
+    name = D.name("cat", lang)
+    assert make(lang=lang.lower())._find(name) == "cat"
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_first_name_is_right(lang):
+    """The name Emkay says is a right guess for its own drawing."""
+    for i in D.all_ids():
+        assert D.judge(i, D.name(i, lang), lang) == "right", (lang, i)

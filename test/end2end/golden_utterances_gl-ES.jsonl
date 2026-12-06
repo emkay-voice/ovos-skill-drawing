@@ -1,0 +1,32 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "xoguemos a debuxa e adiviña", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "xoga a debuxa e adiviña", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "comeza debuxa e adiviña", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxa e adiviña", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "adiviña o debuxo", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "adiviñemos debuxos", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxa algo e eu adiviño", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "xoguemos a un xogo de debuxos", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "adiviña o que debuxo", "lang": "gl-ES", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxa e adiviña con animais", "lang": "gl-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "xoga a debuxa e adiviña con animais", "lang": "gl-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "adiviñemos animais", "lang": "gl-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "adiviña debuxos de animais", "lang": "gl-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxa animais e eu adiviño", "lang": "gl-ES", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ensíname a debuxar", "lang": "gl-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dáme unha clase de debuxo", "lang": "gl-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "clase de debuxo", "lang": "gl-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "quero aprender a debuxar", "lang": "gl-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "podes ensinarme a debuxar", "lang": "gl-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxemos xuntos", "lang": "gl-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxa comigo", "lang": "gl-ES", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ensíname a debuxar un gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ensíname a debuxar unha gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ensíname a debuxar gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "como se debuxa un gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "como se debuxa unha gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "como debuxo gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxemos un gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "debuxemos gato", "lang": "gl-ES", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "que sabes debuxar", "lang": "gl-ES", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "que debuxos coñeces", "lang": "gl-ES", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "que me podes ensinar a debuxar", "lang": "gl-ES", "intent_label": "what_can.intent"}

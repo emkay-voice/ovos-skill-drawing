@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-drawing.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-drawing",
+  "package_name": "ovos-skill-drawing",
+  "pip_spec": "ovos-skill-drawing",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dessine et devine",
+  "description": "Dessine et devine – Emkay dessine trait par trait et tu devines ce que c'est – et un professeur de dessin qui dessine une partie à la fois pendant que tu dessines avec lui. Plus de 200 dessins. Fonctionne aussi sans écran.",
+  "examples": [
+    "jouons à dessine et devine",
+    "devine le dessin",
+    "dessine et devine avec animaux",
+    "apprends moi à dessiner un chat",
+    "qu'est ce que tu sais dessiner"
+  ],
+  "tags": [
+    "dessin",
+    "dessine et devine",
+    "jeu",
+    "professeur",
+    "enfants",
+    "famille",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png"
+}

@@ -1,0 +1,33 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lass uns zeichnen und raten spielen", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spiel zeichnen und raten", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "starte zeichnen und raten", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeichnen und raten", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "errate die zeichnung", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lass uns zeichnungen raten", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeichne etwas und ich rate", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spiel ein zeichenspiel", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "rate was ich zeichne", "lang": "de-DE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeichnen und raten mit tiere", "lang": "de-DE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spiel zeichnen und raten mit tiere", "lang": "de-DE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lass uns tiere raten", "lang": "de-DE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeichnungen von tiere raten", "lang": "de-DE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeichne tiere und ich rate", "lang": "de-DE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "bring mir zeichnen bei", "lang": "de-DE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gib mir eine zeichenstunde", "lang": "de-DE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeichenstunde", "lang": "de-DE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ich möchte zeichnen lernen", "lang": "de-DE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "kannst du mir zeichnen beibringen", "lang": "de-DE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lass uns zusammen zeichnen", "lang": "de-DE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeichne mit mir", "lang": "de-DE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "bring mir bei einen katze zu zeichnen", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "bring mir bei eine katze zu zeichnen", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "bring mir bei ein katze zu zeichnen", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "wie zeichnet man einen katze", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "wie zeichnet man eine katze", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "wie zeichnet man ein katze", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "wie zeichnet man katze", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "zeig mir wie man katze zeichnet", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lass uns katze zeichnen", "lang": "de-DE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "was kannst du zeichnen", "lang": "de-DE", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "welche zeichnungen kannst du", "lang": "de-DE", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "was kannst du mir zeichnen beibringen", "lang": "de-DE", "intent_label": "what_can.intent"}

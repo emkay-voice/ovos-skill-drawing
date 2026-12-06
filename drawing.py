@@ -102,6 +102,16 @@ def playable(lang, category=None):
 ENDINGS = {
     "da": ["erne", "ene", "ers", "er", "en", "et", "e", "n", "t", "s"],
     "en": ["es", "s"],
+    "sv": ["arna", "orna", "erna", "en", "et", "na", "ar", "or", "er", "n", "t"],
+    "nb": ["ene", "en", "et", "er", "a", "e"],
+    "de": ["en", "er", "es", "n", "s", "e"],
+    "nl": ["en", "s"],
+    "fr": ["s", "x"],
+    "es": ["es", "s"],
+    "pt": ["es", "s"],
+    "ca": ["es", "s"],
+    "gl": ["es", "s"],
+    "eu": ["arekin", "aren", "ari", "ak", "a"],
 }
 
 
