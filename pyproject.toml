@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-drawing"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Draw and guess - Emkay draws a line at a time and you guess - and a drawing teacher you draw along with. Over 200 drawings. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}
