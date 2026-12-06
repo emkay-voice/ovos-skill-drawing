@@ -1,0 +1,218 @@
+{
+ "lang": "nb-NO",
+ "title": "Tegn og gjett",
+ "names": [
+  "tegn og gjett",
+  "tegnespill",
+  "gjett tegningen",
+  "tegnelek"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Hva tegner jeg?",
+   "Hva mon det blir?",
+   "Kan du gjette hva det er?",
+   "Hva tror du det er?"
+  ],
+  "no": [
+   "Nei.",
+   "Nope.",
+   "Neiii.",
+   "Slett ikke.",
+   "Nei, prøv igjen.",
+   "Kaldt.",
+   "Feil."
+  ],
+  "close": [
+   "Nærme!",
+   "Veldig nærme!",
+   "Varmt!",
+   "Nesten!"
+  ],
+  "right": [
+   "Ja! {name}! {points} poeng.",
+   "Riktig! {name}. Du får {points} poeng.",
+   "Ja, det er {name}! {points} poeng til deg."
+  ],
+  "reveal": [
+   "Det var {name}.",
+   "Svaret var {name}.",
+   "Det skulle forestille {name}."
+  ],
+  "voice_line": [
+   "Jeg tegner {shape} til {part}.",
+   "Nå {shape} til {part}.",
+   "Her kommer {shape} til {part}."
+  ],
+  "voice_part": [
+   "Nå tegner jeg {part}.",
+   "Her kommer {part}."
+  ],
+  "teach_start": [
+   "Dagens tegning er: {name}. Finn en blyant og et ark. Jeg tegner én del om gangen, og du tegner med. Si igjen hvis du vil høre et trinn en gang til.",
+   "La oss tegne! Dagens tegning er: {name}. Finn papir og blyant, og tegn med, én del om gangen."
+  ],
+  "step_first": [
+   "Start med {shape} til {part}.",
+   "Først {shape} til {part}."
+  ],
+  "step": [
+   "Nå {shape} til {part}.",
+   "Så {shape} til {part}.",
+   "Tegn {shape} til {part}."
+  ],
+  "step_last": [
+   "Til slutt {shape} til {part}.",
+   "Den siste delen: {shape} til {part}."
+  ],
+  "step_part": [
+   "Tegn nå {part}.",
+   "Så {part}, akkurat som på tegningen min."
+  ],
+  "teach_done": [
+   "Sånn! Tegningen er ferdig. Godt tegnet!",
+   "Ferdig! Nå har du også tegnet den. Flott!"
+  ],
+  "teach_unknown": "{thing} kan jeg ikke tegne ennå. Jeg kan for eksempel tegne: {examples}, og mange flere.",
+  "what_can": "Jeg kan tegne {count} ting: {categories}. For eksempel: {examples}. Si tegn og gjett for å spille, eller lær meg å tegne for å tegne med.",
+  "finished_solo": [
+   "Det var den siste tegningen. Du fikk {points} poeng til sammen.",
+   "Da er spillet slutt. {points} poeng! Godt tegnet av meg, godt gjettet av deg."
+  ],
+  "welcome_back": "Velkommen tilbake.",
+  "bye": "Spillet er lagret. Si spill tegn og gjett for å fortsette.",
+  "list": "{items} og {last}",
+  "rules": "Jeg tegner én strek om gangen, og dere gjetter. Jo færre streker, jo flere poeng.",
+  "setup_ask": "Hvem er med? Si navnene deres, for eksempel Anna, Peter og meg. Eller bare meg.",
+  "setup_ask_again": "Sist var det {last}. Si samme som sist, eller hvem som er med.",
+  "setup_again": "Si hvem som er med, for eksempel Anna, Peter og meg. Eller bare meg.",
+  "players_are": "Med i spillet: {names}.",
+  "me_name": "Deg",
+  "turn": [
+   "{name}, det er din tur. Hva tegner jeg?",
+   "Din tur, {name}. Hva er det?"
+  ],
+  "right_player": [
+   "Ja! {name}! {points} poeng til {player}.",
+   "Riktig, {player}! Det er {name}. {points} poeng."
+  ],
+  "score_line": "Stillingen: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Du har {points} poeng.",
+  "winner": "{name} vinner med {points} poeng! Godt gjettet!",
+  "draw_game": "Uavgjort: {names}, med {points} poeng hver!",
+  "where": "Vi er på tegning {number} av {total}.",
+  "help": "Gjett hva jeg tegner. Si jeg gir opp for å se svaret, en strek til for et hint, eller hva er stillingen.",
+  "teach_where": "Vi var på trinn {step}.",
+  "teach_help": "Si videre for å fortsette, igjen for å høre et trinn en gang til, eller tilbake for det forrige.",
+  "panel_who": "Hvem er med?",
+  "panel_points": "poeng"
+ },
+ "give_up": [
+  "jeg gir opp",
+  "gir opp",
+  "pass",
+  "ingen anelse",
+  "jeg vet ikke",
+  "vet ikke",
+  "si det",
+  "vis meg det"
+ ],
+ "repeat": [
+  "igjen",
+  "gjenta",
+  "si det igjen",
+  "en gang til",
+  "hva sa du"
+ ],
+ "back": [
+  "tilbake",
+  "gå tilbake",
+  "den forrige",
+  "forrige"
+ ],
+ "quit": [
+  "avbryt",
+  "stopp spillet",
+  "slutt",
+  "avslutt spillet",
+  "slutt å tegne"
+ ],
+ "restart": [
+  "start på nytt",
+  "nytt spill",
+  "fra begynnelsen"
+ ],
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "more": [
+  "en strek til",
+  "en strek mer",
+  "flere streker",
+  "et hint",
+  "gi meg et hint",
+  "tegn mer"
+ ],
+ "same_as_last": [
+  "samme som sist",
+  "likt som sist",
+  "de samme",
+  "det samme som sist"
+ ],
+ "just_me": [
+  "bare meg",
+  "kun meg",
+  "meg selv",
+  "ingen andre",
+  "bare én"
+ ],
+ "me": [
+  "meg",
+  "jeg"
+ ],
+ "filler": [
+  "det er",
+  "vi er",
+  "spiller",
+  "er",
+  "med",
+  "også",
+  "ok",
+  "okei",
+  "spillerne"
+ ],
+ "and_words": [
+  "og",
+  "pluss"
+ ],
+ "score_q": [
+  "hva er stillingen",
+  "stillingen",
+  "hvem leder",
+  "hvem vinner",
+  "poeng"
+ ],
+ "turn_q": [
+  "hvem sin tur",
+  "hvem er neste",
+  "hvem skal"
+ ],
+ "help": [
+  "hjelp",
+  "hva skal jeg si",
+  "hvordan virker det"
+ ],
+ "rules_page": [
+  "Emkay tegner én strek om gangen. Gjett så snart du vet hva det er.",
+  "En feil gjetning gir én strek til; en gjetning nær gir nærme!",
+  "Jo færre streker, jo flere poeng: ett for hver strek som ikke trengtes, og ett for gjetningen.",
+  "Er dere flere, er hver tegning neste spillers tur. Si et navn med en gjetning, så får den spilleren poengene.",
+  "Si jeg gir opp for å se svaret, en strek til for et hint, eller hva er stillingen.",
+  "Lær meg å tegne en katt: Emkay tegner én del om gangen, delen du skal tegne nå i blått, og du tegner med på papir."
+ ]
+}

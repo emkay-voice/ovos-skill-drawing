@@ -2,19 +2,30 @@
 
 ## Architecture at a glance
 
-- `drawing.py` - the drawings without OVOS: loading `drawings/*.json`,
-  the words of a language, telling a right guess from a close one
-  (`judge()`), the teacher's words for a stroke, and the SVG. Plain
-  functions, easy to test.
-- `__init__.py` - the skill: draw and guess (a game of drawings, a line
-  at a time) and the teacher (a part at a time, with a spoken step).
-  Questions go through converse (`asking.py`, the same file as in every
-  quiz skill of emkay-voice); stop works as in the quiz skills.
-- `screen.py` - the picture on the screen (SYSTEM_ImageFrame); the newest
-  stroke draws itself with SMIL.
+- `boardgame.py` - the same file as in every board game of emkay-voice
+  (Ludo, chess …): start and resume, turns through converse, saving after
+  every turn and My Emkay sync, stop, OCP's search, the control panel's
+  messages, the picture for a lying or a standing screen, the rules page.
+  Change it in one game and copy it to the others.
+- `engine.py` - the game without OVOS: players, turns, points, a drawing a
+  line at a time, the teacher's steps. All of it in one dict, `g`, which is
+  what gets saved.
+- `drawing.py` - the drawings: loading `drawings/*.json`, the words of a
+  language, telling a right guess from a close one (`judge()`), the
+  teacher's words for a stroke, and the SVG of the lines.
+- `picture.py` - the screen: the drawing, whose turn and the points.
+- `__init__.py` - the skill: the intents (play, a category, teach, what can
+  you draw), a lesson's own save, and the idle timer (one more line when
+  nobody says anything).
 - `tools/pen.py` and `tools/motifs/*.py` - where the drawings are written.
 - `tools/draw.py` - writes `drawings/*.json` from the motifs, and with
   `--sheet` the sheets in `docs/`.
+- `tools/golden.py` - the ovoscope golden utterances in `test/end2end/`.
+
+The words of the game (what Emkay says, the words it listens for, the rules
+page) are in `locale/<lang>/game.json`; the control panel's texts in
+`locale/<lang>/controlpanel.json`; the drawings' names and the teacher's
+parts and shapes in `locale/<lang>/drawings.json`.
 
 ## Adding a drawing
 

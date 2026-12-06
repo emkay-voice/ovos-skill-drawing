@@ -1,0 +1,215 @@
+{
+ "lang": "nl-NL",
+ "title": "Tekenen en raden",
+ "names": [
+  "tekenen en raden",
+  "tekenspel",
+  "raad de tekening"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Wat teken ik?",
+   "Wat zou het worden?",
+   "Kun je raden wat het is?",
+   "Wat denk je dat het is?"
+  ],
+  "no": [
+   "Nee.",
+   "Nope.",
+   "Neeee.",
+   "Helemaal niet.",
+   "Nee, probeer nog eens.",
+   "Koud.",
+   "Fout."
+  ],
+  "close": [
+   "Bijna!",
+   "Heel dichtbij!",
+   "Warm!",
+   "Dichtbij!"
+  ],
+  "right": [
+   "Ja! {name}! {points} punten.",
+   "Goed zo! {name}. Je krijgt {points} punten.",
+   "Ja, het is {name}! {points} punten voor jou."
+  ],
+  "reveal": [
+   "Het was: {name}.",
+   "Het antwoord was: {name}.",
+   "Het moest {name} voorstellen."
+  ],
+  "voice_line": [
+   "Ik teken {shape} voor {part}.",
+   "Nu {shape} voor {part}.",
+   "Hier komt {shape} voor {part}."
+  ],
+  "voice_part": [
+   "Nu teken ik {part}.",
+   "Hier komt {part}."
+  ],
+  "teach_start": [
+   "De tekening van vandaag: {name}. Pak een potlood en een vel papier. Ik teken één deel tegelijk, en jij tekent mee. Zeg nog eens als je een stap opnieuw wilt horen.",
+   "Laten we tekenen! Vandaag: {name}. Pak papier en potlood en teken mee, deel voor deel."
+  ],
+  "step_first": [
+   "Begin met {shape} voor {part}.",
+   "Eerst {shape} voor {part}."
+  ],
+  "step": [
+   "Nu {shape} voor {part}.",
+   "Dan {shape} voor {part}.",
+   "Teken {shape} voor {part}."
+  ],
+  "step_last": [
+   "Als laatste {shape} voor {part}.",
+   "Het laatste deel: {shape} voor {part}."
+  ],
+  "step_part": [
+   "Teken nu {part}.",
+   "Dan {part}, net als op mijn tekening."
+  ],
+  "teach_done": [
+   "Zo! De tekening is klaar. Goed gedaan!",
+   "Klaar! Nu heb jij hem ook getekend. Mooi!"
+  ],
+  "teach_unknown": "{thing} kan ik nog niet tekenen. Ik kan bijvoorbeeld: {examples}, en nog veel meer.",
+  "what_can": "Ik kan {count} dingen tekenen: {categories}. Bijvoorbeeld: {examples}. Zeg tekenen en raden om te spelen, of leer me tekenen om mee te tekenen.",
+  "finished_solo": [
+   "Dat was de laatste tekening. Je hebt {points} punten in totaal.",
+   "Het spel is afgelopen. {points} punten! Goed getekend door mij, goed geraden door jou."
+  ],
+  "welcome_back": "Welkom terug.",
+  "bye": "Het spel is bewaard. Zeg speel tekenen en raden om verder te gaan.",
+  "list": "{items} en {last}",
+  "rules": "Ik teken lijn voor lijn, en jullie raden. Hoe minder lijnen, hoe meer punten.",
+  "setup_ask": "Wie spelen er mee? Zeg jullie namen, bijvoorbeeld Anna, Peter en ik. Of alleen ik.",
+  "setup_ask_again": "Vorige keer waren het {last}. Zeg hetzelfde als vorige keer, of wie er meespelen.",
+  "setup_again": "Zeg wie er meespelen, bijvoorbeeld Anna, Peter en ik. Of alleen ik.",
+  "players_are": "Er spelen mee: {names}.",
+  "me_name": "Jij",
+  "turn": [
+   "{name}, jouw beurt. Wat teken ik?",
+   "Aan jou, {name}. Wat is het?"
+  ],
+  "right_player": [
+   "Ja! {name}! {points} punten voor {player}.",
+   "Goed, {player}! Het is {name}. {points} punten."
+  ],
+  "score_line": "De stand: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Je hebt {points} punten.",
+  "winner": "{name} wint met {points} punten! Goed geraden!",
+  "draw_game": "Gelijkspel: {names}, met elk {points} punten!",
+  "where": "We zijn bij tekening {number} van {total}.",
+  "help": "Raad wat ik teken. Zeg ik geef het op voor het antwoord, nog een lijn voor een hint, of wat is de stand.",
+  "teach_where": "We waren bij stap {step}.",
+  "teach_help": "Zeg verder om door te gaan, nog eens om een stap opnieuw te horen, of terug voor de vorige.",
+  "panel_who": "Wie spelen er mee?",
+  "panel_points": "punten"
+ },
+ "give_up": [
+  "ik geef het op",
+  "geef op",
+  "pas",
+  "geen idee",
+  "ik weet het niet",
+  "weet niet",
+  "zeg het maar",
+  "laat zien"
+ ],
+ "repeat": [
+  "nog eens",
+  "herhaal",
+  "zeg het nog eens",
+  "nog een keer",
+  "wat zei je"
+ ],
+ "back": [
+  "terug",
+  "ga terug",
+  "de vorige",
+  "vorige"
+ ],
+ "quit": [
+  "annuleer",
+  "stop het spel",
+  "ophouden",
+  "stop met tekenen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "nieuw spel",
+  "van voren af aan"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "more": [
+  "nog een lijn",
+  "nog een streep",
+  "meer lijnen",
+  "een hint",
+  "geef me een hint",
+  "teken meer"
+ ],
+ "same_as_last": [
+  "hetzelfde als vorige keer",
+  "zoals vorige keer",
+  "dezelfde",
+  "dezelfde spelers"
+ ],
+ "just_me": [
+  "alleen ik",
+  "alleen mij",
+  "ik alleen",
+  "niemand anders",
+  "maar één"
+ ],
+ "me": [
+  "ik",
+  "mij"
+ ],
+ "filler": [
+  "dat zijn",
+  "we zijn",
+  "spelen",
+  "speelt",
+  "mee",
+  "en ook",
+  "ok",
+  "oké"
+ ],
+ "and_words": [
+  "en",
+  "plus"
+ ],
+ "score_q": [
+  "wat is de stand",
+  "de stand",
+  "wie staat voor",
+  "wie wint",
+  "punten"
+ ],
+ "turn_q": [
+  "wiens beurt",
+  "wie is de volgende",
+  "wie moet"
+ ],
+ "help": [
+  "help",
+  "wat moet ik zeggen",
+  "hoe werkt het"
+ ],
+ "rules_page": [
+  "Emkay tekent lijn voor lijn. Raad zodra je weet wat het is.",
+  "Een fout antwoord geeft een lijn erbij; een antwoord dat in de buurt komt geeft bijna!",
+  "Hoe minder lijnen, hoe meer punten: één voor elke lijn die niet nodig was, en één voor het antwoord.",
+  "Met meer spelers is elke tekening de beurt van de volgende. Zeg een naam bij je antwoord, dan krijgt die speler de punten.",
+  "Zeg ik geef het op voor het antwoord, nog een lijn voor een hint, of wat is de stand.",
+  "Leer me een kat tekenen: Emkay tekent deel voor deel, het deel van nu in het blauw, en jij tekent mee op papier."
+ ]
+}

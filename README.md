@@ -16,6 +16,10 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 ```
 "let's play draw and guess"
+"Anna, Peter and me"                    (who plays)
+"Peter says a dog"                      (a guess, points to Peter)
+"one more line" / "I give up" / "what's the score"
+"show the rules"
 "guess the drawing"
 "draw and guess with animals"
 "teach me to draw a cat"
@@ -27,10 +31,17 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 ## Settings
 
+All of them on the skill's page in the control panel too, where you can also
+start, stop or throw away the saved game.
+
 | Setting | Default | |
 |---|---|---|
-| `drawings_per_round` | 5 | How many drawings a game has (1 to 20) |
-| `show_pictures` | on | Draw on the screen |
+| `drawings_per_player` | 3 | Drawings for each player, when you are more than one |
+| `drawings_per_round` | 5 | Drawings when you play alone |
+| `seconds_per_line` | 12 | Seconds of silence before one more line is drawn |
+| `seconds_per_step` | 30 | Seconds of silence before the teacher goes on |
+| `pictures` | on | Draw on the screen |
+| `layout` | auto | The screen standing or lying – auto asks the screen |
 | `describe_lines` | off | Also say what is drawn when there is a screen |
 
 ## Languages
@@ -44,12 +55,18 @@ Dane. Corrections are very welcome, here or through OVOS Localize.
 
 ## Draw and guess
 
-Emkay draws a line at a time, and you guess whenever you like. A wrong
-guess gets a "no", a "nope" or a "noooo" - and one more line. A guess that is
-near it - "a wolf" for a dog, "a house" for a skyscraper, "walking" for
-running - gets "close!". The fewer lines it took, the more points: one for
-every line that wasn't needed, and one for the guess. A game is five
-drawings; say "I give up" to see the answer.
+Emkay first asks who plays: say your names ("Anna, Peter and me"), "just
+me", or "the same as last time". Then it draws a line at a time, and you
+guess whenever you like. A wrong guess gets a "no", a "nope" or a "noooo" -
+and one more line. A guess that is near it - "a wolf" for a dog, "a house"
+for a skyscraper, "walking" for running - gets "close!". Nobody saying
+anything for a while gives one more line too, or "one more line" asks for it.
+
+With more players, each drawing is the next player's turn, by name, and the
+points are kept by name: one for every line that wasn't needed, and one for
+the guess. Say a name with the guess ("Peter says a dog") and the points go
+to Peter, even on Anna's turn. "What's the score", "whose turn", and at the
+end the winner. "Show the rules" puts the rules on the screen and reads them.
 
 A thing can have several right names, and all of them are right: a
 skyscraper is also a hotel, a block of flats or apartments; running is
@@ -60,12 +77,21 @@ Ask for a category to play only that: animals, food, things at home,
 clothes, vehicles, nature, buildings, famous places, things you do, people,
 holidays, sport and play.
 
+### Saved as you go
+
+Like emkay-voice's board games (it is built on the same base, `boardgame.py`),
+the game is saved after every turn - and on your other Emkays too, with My
+Emkay. "Stop" saves it; "play draw and guess" goes on where you were, with
+the same players and points. A lesson has its own save, so stopping a lesson
+doesn't lose the game, or the other way round.
+
 ## The drawing teacher
 
 Emkay draws one part at a time and says what it is - "start with an oval
 for the body", "now four lines for the legs" - and you draw along on
 paper. The newest part is blue on the screen. Say "again" to hear a step
-once more, "back" for the one before; silence or "next" goes on.
+once more, "back" for the one before; silence or "next" goes on. Stopped
+halfway, "teach me to draw" goes on at the step you were at.
 
 Ask for something ("teach me to draw a lighthouse"), or just "teach me to
 draw", and Emkay picks an easy one.

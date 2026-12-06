@@ -1,0 +1,214 @@
+{
+ "lang": "es-ES",
+ "title": "Dibuja y adivina",
+ "names": [
+  "dibuja y adivina",
+  "juego de dibujos",
+  "adivina el dibujo"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "¿Qué estoy dibujando?",
+   "¿Qué será?",
+   "¿Adivinas qué es?",
+   "¿Qué crees que es?"
+  ],
+  "no": [
+   "No.",
+   "Nop.",
+   "Nooo.",
+   "Para nada.",
+   "No, prueba otra vez.",
+   "Frío.",
+   "Fallaste."
+  ],
+  "close": [
+   "¡Casi!",
+   "¡Muy cerca!",
+   "¡Caliente!",
+   "¡Cerca!"
+  ],
+  "right": [
+   "¡Sí! ¡{name}! {points} puntos.",
+   "¡Correcto! {name}. Ganas {points} puntos.",
+   "¡Sí, es {name}! {points} puntos para ti."
+  ],
+  "reveal": [
+   "Era: {name}.",
+   "La respuesta era: {name}.",
+   "Tenía que ser: {name}."
+  ],
+  "voice_line": [
+   "Dibujo {shape} para {part}.",
+   "Ahora {shape} para {part}.",
+   "Aquí va {shape} para {part}."
+  ],
+  "voice_part": [
+   "Ahora dibujo {part}.",
+   "Aquí va {part}."
+  ],
+  "teach_start": [
+   "El dibujo de hoy: {name}. Coge un lápiz y un papel. Dibujo una parte cada vez, y tú dibujas conmigo. Di otra vez si quieres oír un paso de nuevo.",
+   "¡A dibujar! Hoy: {name}. Coge papel y lápiz, y dibuja conmigo, parte por parte."
+  ],
+  "step_first": [
+   "Empieza con {shape} para {part}.",
+   "Primero, {shape} para {part}."
+  ],
+  "step": [
+   "Ahora {shape} para {part}.",
+   "Después {shape} para {part}.",
+   "Dibuja {shape} para {part}."
+  ],
+  "step_last": [
+   "Por último, {shape} para {part}.",
+   "La última parte: {shape} para {part}."
+  ],
+  "step_part": [
+   "Dibuja ahora {part}.",
+   "Después {part}, como en mi dibujo."
+  ],
+  "teach_done": [
+   "¡Ya está! El dibujo está terminado. ¡Muy bien!",
+   "¡Listo! Ahora tú también lo has dibujado. ¡Qué bonito!"
+  ],
+  "teach_unknown": "Todavía no sé dibujar {thing}. Sé dibujar, por ejemplo: {examples}, y muchos más.",
+  "what_can": "Sé dibujar {count} cosas: {categories}. Por ejemplo: {examples}. Di dibuja y adivina para jugar, o enséñame a dibujar para dibujar conmigo.",
+  "finished_solo": [
+   "Ese era el último dibujo. Tienes {points} puntos en total.",
+   "Se acabó el juego. ¡{points} puntos! Bien dibujado por mí, bien adivinado por ti."
+  ],
+  "welcome_back": "Bienvenido de nuevo.",
+  "bye": "La partida está guardada. Di juega a dibuja y adivina para seguir.",
+  "list": "{items} y {last}",
+  "rules": "Dibujo línea a línea, y vosotros adivináis. Cuantas menos líneas, más puntos.",
+  "setup_ask": "¿Quién juega? Decid vuestros nombres, por ejemplo Ana, Pedro y yo. O solo yo.",
+  "setup_ask_again": "La última vez erais {last}. Di los mismos que la última vez, o quién juega.",
+  "setup_again": "Di quién juega, por ejemplo Ana, Pedro y yo. O solo yo.",
+  "players_are": "Juegan: {names}.",
+  "me_name": "Tú",
+  "turn": [
+   "{name}, te toca. ¿Qué estoy dibujando?",
+   "Tu turno, {name}. ¿Qué es?"
+  ],
+  "right_player": [
+   "¡Sí! ¡{name}! {points} puntos para {player}.",
+   "¡Correcto, {player}! Es {name}. {points} puntos."
+  ],
+  "score_line": "El marcador: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Tienes {points} puntos.",
+  "winner": "¡{name} gana con {points} puntos! ¡Bien adivinado!",
+  "draw_game": "Empate: {names}, con {points} puntos cada uno.",
+  "where": "Vamos por el dibujo {number} de {total}.",
+  "help": "Adivina lo que dibujo. Di me rindo para ver la respuesta, otra línea para una pista, o cómo va el marcador.",
+  "teach_where": "Íbamos por el paso {step}.",
+  "teach_help": "Di siguiente para seguir, otra vez para oír un paso de nuevo, o atrás para el anterior.",
+  "panel_who": "¿Quién juega?",
+  "panel_points": "puntos"
+ },
+ "give_up": [
+  "me rindo",
+  "paso",
+  "ni idea",
+  "no lo sé",
+  "no sé",
+  "dímelo",
+  "enséñamelo"
+ ],
+ "repeat": [
+  "otra vez",
+  "repite",
+  "dilo otra vez",
+  "una vez más",
+  "qué has dicho"
+ ],
+ "back": [
+  "atrás",
+  "vuelve atrás",
+  "el anterior",
+  "anterior"
+ ],
+ "quit": [
+  "cancela",
+  "para el juego",
+  "termina el juego",
+  "deja de dibujar"
+ ],
+ "restart": [
+  "empezar de nuevo",
+  "nueva partida",
+  "desde el principio"
+ ],
+ "rules_q": [
+  "enséñame las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "more": [
+  "otra línea",
+  "una línea más",
+  "más líneas",
+  "una pista",
+  "dame una pista",
+  "dibuja más"
+ ],
+ "same_as_last": [
+  "los mismos que la última vez",
+  "como la última vez",
+  "los mismos",
+  "igual que la última vez"
+ ],
+ "just_me": [
+  "solo yo",
+  "yo solo",
+  "yo sola",
+  "nadie más",
+  "solo uno"
+ ],
+ "me": [
+  "yo",
+  "mí"
+ ],
+ "filler": [
+  "son",
+  "somos",
+  "juega",
+  "juegan",
+  "con",
+  "y también",
+  "vale",
+  "ok"
+ ],
+ "and_words": [
+  "y",
+  "más"
+ ],
+ "score_q": [
+  "cómo va el marcador",
+  "el marcador",
+  "quién gana",
+  "quién va ganando",
+  "los puntos"
+ ],
+ "turn_q": [
+  "a quién le toca",
+  "quién es el siguiente",
+  "de quién es el turno"
+ ],
+ "help": [
+  "ayuda",
+  "qué digo",
+  "cómo funciona"
+ ],
+ "rules_page": [
+  "Emkay dibuja línea a línea. Adivina en cuanto sepas qué es.",
+  "Una respuesta equivocada da otra línea; una cercana da ¡casi!",
+  "Cuantas menos líneas, más puntos: uno por cada línea que no hizo falta, y uno por la respuesta.",
+  "Con varios jugadores, cada dibujo es el turno del siguiente. Di un nombre con la respuesta para dar los puntos a ese jugador.",
+  "Di me rindo para ver la respuesta, otra línea para una pista, o cómo va el marcador.",
+  "Enséñame a dibujar un gato: Emkay dibuja parte por parte, la de ahora en azul, y tú dibujas con él en papel."
+ ]
+}

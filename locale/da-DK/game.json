@@ -1,0 +1,235 @@
+{
+ "lang": "da-DK",
+ "title": "Tegn og gæt",
+ "names": [
+  "tegn og gæt",
+  "tegnespil",
+  "gæt tegningen",
+  "tegneleg"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Hvad tegner jeg?",
+   "Hvad mon det bliver?",
+   "Kan du gætte, hvad det er?",
+   "Hvad tror du, det er?"
+  ],
+  "no": [
+   "Nej.",
+   "Nope.",
+   "Næææ.",
+   "Slet ikke.",
+   "Næ, prøv igen.",
+   "Koldt.",
+   "Nix.",
+   "Forkert.",
+   "Nej, ikke det."
+  ],
+  "close": [
+   "Tæt på!",
+   "Meget tæt på!",
+   "Varm!",
+   "Næsten!",
+   "Uh, tæt på!",
+   "Det bliver varmere!"
+  ],
+  "right": [
+   "Ja! {name}! {points} point.",
+   "Rigtigt! {name}. Du får {points} point.",
+   "Ja, det er det! {name}! {points} point til dig.",
+   "Ja! Det er {name}. {points} point."
+  ],
+  "reveal": [
+   "Det var {name}.",
+   "Svaret var {name}.",
+   "Det skulle forestille {name}."
+  ],
+  "voice_line": [
+   "Jeg tegner {shape} til {part}.",
+   "Nu {shape} til {part}.",
+   "Her kommer {shape} til {part}.",
+   "Så {shape} til {part}."
+  ],
+  "voice_part": [
+   "Nu tegner jeg {part}.",
+   "Her kommer {part}."
+  ],
+  "teach_start": [
+   "Dagens tegning er: {name}. Find en blyant og et stykke papir. Jeg tegner en del ad gangen, og du tegner med. Sig igen, hvis du vil høre et trin en gang til.",
+   "Lad os tegne! Dagens tegning er: {name}. Find papir og blyant, og tegn med, en del ad gangen."
+  ],
+  "step_first": [
+   "Start med {shape} til {part}.",
+   "Først {shape} til {part}.",
+   "Vi begynder med {shape} til {part}."
+  ],
+  "step": [
+   "Nu {shape} til {part}.",
+   "Så {shape} til {part}.",
+   "Tegn {shape} til {part}.",
+   "Derefter {shape} til {part}."
+  ],
+  "step_last": [
+   "Til sidst {shape} til {part}.",
+   "Og så til sidst {shape} til {part}.",
+   "Den sidste del: {shape} til {part}."
+  ],
+  "step_part": [
+   "Tegn nu {part}.",
+   "Så {part}.",
+   "Nu {part}, ligesom på min tegning."
+  ],
+  "teach_done": [
+   "Sådan! Tegningen er færdig. Godt tegnet!",
+   "Færdig! Nu har du også tegnet den. Flot!",
+   "Så er tegningen færdig. Hold den op og sammenlign med min!"
+  ],
+  "teach_unknown": [
+   "{thing} kan jeg ikke tegne endnu. Jeg kan for eksempel tegne: {examples}, og mange flere.",
+   "{thing} er ikke en af mine tegninger endnu. Prøv: {examples}."
+  ],
+  "what_can": "Jeg kan tegne {count} ting: {categories}. For eksempel: {examples}. Sig tegn og gæt for at spille, eller lær mig at tegne for at tegne med.",
+  "finished_solo": [
+   "Det var den sidste tegning. Du fik {points} point i alt.",
+   "Så er spillet slut. {points} point! Godt tegnet af mig, godt gættet af dig."
+  ],
+  "welcome_back": "Velkommen tilbage.",
+  "bye": "Spillet er gemt. Sig spil tegn og gæt for at fortsætte.",
+  "list": "{items} og {last}",
+  "rules": "Jeg tegner en streg ad gangen, og I gætter. Jo færre streger, jo flere point.",
+  "setup_ask": "Hvem spiller med? Sig jeres navne, for eksempel Anna, Peter og mig. Eller bare mig.",
+  "setup_ask_again": "Sidst var det {last}. Sig samme som sidst, eller hvem der spiller med.",
+  "setup_again": "Sig hvem der spiller med, for eksempel Anna, Peter og mig. Eller bare mig.",
+  "players_are": "Med i spillet: {names}.",
+  "me_name": "Dig",
+  "turn": [
+   "{name}, det er din tur. Hvad tegner jeg?",
+   "Din tur, {name}. Hvad er det?"
+  ],
+  "right_player": [
+   "Ja! {name}! {points} point til {player}.",
+   "Rigtigt, {player}! Det er {name}. {points} point."
+  ],
+  "score_line": "Stillingen: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Du har {points} point.",
+  "winner": "{name} vinder med {points} point! Flot gættet!",
+  "draw_game": "Uafgjort: {names}, med {points} point hver!",
+  "where": "Vi er ved tegning {number} af {total}.",
+  "help": "Gæt hvad jeg tegner. Sig jeg giver op for at se svaret, en streg til for et hint, eller hvad er stillingen.",
+  "teach_where": "Vi var ved trin {step}.",
+  "teach_help": "Sig videre for at fortsætte, igen for at høre et trin en gang til, eller tilbage for det forrige.",
+  "panel_who": "Hvem spiller med?",
+  "panel_points": "point"
+ },
+ "give_up": [
+  "jeg giver op",
+  "giver op",
+  "pas",
+  "ingen anelse",
+  "det ved jeg ikke",
+  "aner det ikke",
+  "sig det",
+  "vis mig det",
+  "ved det ikke"
+ ],
+ "repeat": [
+  "igen",
+  "gentag",
+  "sig det igen",
+  "en gang til",
+  "hvad sagde du",
+  "hvad"
+ ],
+ "back": [
+  "tilbage",
+  "gå tilbage",
+  "den forrige",
+  "forrige"
+ ],
+ "quit": [
+  "annuller",
+  "stop spillet",
+  "slut",
+  "afslut spillet",
+  "hold op med at tegne"
+ ],
+ "restart": [
+  "start forfra",
+  "nyt spil",
+  "forfra"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "more": [
+  "en streg til",
+  "en streg mere",
+  "flere streger",
+  "et hint",
+  "giv mig et hint",
+  "tegn mere"
+ ],
+ "same_as_last": [
+  "samme som sidst",
+  "ligesom sidst",
+  "de samme",
+  "det samme som sidst"
+ ],
+ "just_me": [
+  "bare mig",
+  "kun mig",
+  "mig selv",
+  "ikke andre",
+  "bare en"
+ ],
+ "me": [
+  "mig",
+  "jeg"
+ ],
+ "filler": [
+  "det er",
+  "vi er",
+  "spiller",
+  "er",
+  "med",
+  "og så",
+  "også",
+  "ok",
+  "okay",
+  "spillerne"
+ ],
+ "and_words": [
+  "og",
+  "plus"
+ ],
+ "score_q": [
+  "hvad er stillingen",
+  "stillingen",
+  "hvem fører",
+  "hvem vinder",
+  "point"
+ ],
+ "turn_q": [
+  "hvis tur",
+  "hvem er den næste",
+  "hvem skal"
+ ],
+ "help": [
+  "hjælp",
+  "hvad skal jeg sige",
+  "hvordan virker det"
+ ],
+ "rules_page": [
+  "Emkay tegner en streg ad gangen. Gæt, så snart du ved, hvad det er.",
+  "Et forkert gæt giver en streg mere; et gæt tæt på giver tæt på!",
+  "Jo færre streger, jo flere point: et for hver streg, der ikke blev brugt, og et for gættet.",
+  "Er I flere, er hver tegning den næstes tur. Sig et navn med et gæt, så får den spiller pointene.",
+  "Sig jeg giver op for at se svaret, en streg til for et hint, eller hvad er stillingen.",
+  "Lær mig at tegne en kat: Emkay tegner en del ad gangen, den del du skal tegne nu i blå, og du tegner med på papir."
+ ]
+}

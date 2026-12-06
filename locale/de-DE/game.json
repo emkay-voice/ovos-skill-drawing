@@ -1,0 +1,217 @@
+{
+ "lang": "de-DE",
+ "title": "Zeichnen und Raten",
+ "names": [
+  "zeichnen und raten",
+  "zeichenspiel",
+  "errate die zeichnung",
+  "malen und raten"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Was zeichne ich?",
+   "Was wird das wohl?",
+   "Kannst du raten, was es ist?",
+   "Was meinst du, was es ist?"
+  ],
+  "no": [
+   "Nein.",
+   "Nö.",
+   "Neeein.",
+   "Gar nicht.",
+   "Nein, versuch es nochmal.",
+   "Kalt.",
+   "Falsch."
+  ],
+  "close": [
+   "Nah dran!",
+   "Ganz nah dran!",
+   "Warm!",
+   "Fast!"
+  ],
+  "right": [
+   "Ja! {name}! {points} Punkte.",
+   "Richtig! {name}. Du bekommst {points} Punkte.",
+   "Ja, das ist {name}! {points} Punkte für dich."
+  ],
+  "reveal": [
+   "Es war: {name}.",
+   "Die Antwort war: {name}.",
+   "Es sollte {name} sein."
+  ],
+  "voice_line": [
+   "Ich zeichne {shape} für {part}.",
+   "Jetzt {shape} für {part}.",
+   "Hier kommt {shape} für {part}."
+  ],
+  "voice_part": [
+   "Jetzt zeichne ich {part}.",
+   "Hier kommt {part}."
+  ],
+  "teach_start": [
+   "Die Zeichnung von heute: {name}. Hol dir einen Stift und ein Blatt Papier. Ich zeichne ein Teil nach dem anderen, und du zeichnest mit. Sag nochmal, wenn du einen Schritt noch einmal hören willst.",
+   "Lass uns zeichnen! Heute: {name}. Nimm Papier und Stift und zeichne mit, ein Teil nach dem anderen."
+  ],
+  "step_first": [
+   "Fang an mit {shape} für {part}.",
+   "Zuerst {shape} für {part}."
+  ],
+  "step": [
+   "Jetzt {shape} für {part}.",
+   "Dann {shape} für {part}.",
+   "Zeichne {shape} für {part}."
+  ],
+  "step_last": [
+   "Zum Schluss {shape} für {part}.",
+   "Der letzte Teil: {shape} für {part}."
+  ],
+  "step_part": [
+   "Zeichne jetzt {part}.",
+   "Dann {part}, genau wie auf meinem Bild."
+  ],
+  "teach_done": [
+   "So! Die Zeichnung ist fertig. Gut gemacht!",
+   "Fertig! Jetzt hast du es auch gezeichnet. Schön!"
+  ],
+  "teach_unknown": "{thing} kann ich noch nicht zeichnen. Ich kann zum Beispiel: {examples}, und viele mehr.",
+  "what_can": "Ich kann {count} Dinge zeichnen: {categories}. Zum Beispiel: {examples}. Sag Zeichnen und Raten zum Spielen, oder bring mir zeichnen bei, um mitzuzeichnen.",
+  "finished_solo": [
+   "Das war das letzte Bild. Du hast insgesamt {points} Punkte.",
+   "Das Spiel ist vorbei. {points} Punkte! Gut gezeichnet von mir, gut geraten von dir."
+  ],
+  "welcome_back": "Willkommen zurück.",
+  "bye": "Das Spiel ist gespeichert. Sag spiel Zeichnen und Raten, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "rules": "Ich zeichne Strich für Strich, und ihr ratet. Je weniger Striche, desto mehr Punkte.",
+  "setup_ask": "Wer spielt mit? Sagt eure Namen, zum Beispiel Anna, Peter und ich. Oder nur ich.",
+  "setup_ask_again": "Letztes Mal waren es {last}. Sag dieselben wie letztes Mal, oder wer mitspielt.",
+  "setup_again": "Sag, wer mitspielt, zum Beispiel Anna, Peter und ich. Oder nur ich.",
+  "players_are": "Es spielen: {names}.",
+  "me_name": "Du",
+  "turn": [
+   "{name}, du bist dran. Was zeichne ich?",
+   "Jetzt du, {name}. Was ist das?"
+  ],
+  "right_player": [
+   "Ja! {name}! {points} Punkte für {player}.",
+   "Richtig, {player}! Es ist {name}. {points} Punkte."
+  ],
+  "score_line": "Der Stand: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Du hast {points} Punkte.",
+  "winner": "{name} gewinnt mit {points} Punkten! Gut geraten!",
+  "draw_game": "Unentschieden: {names}, mit je {points} Punkten!",
+  "where": "Wir sind bei Bild {number} von {total}.",
+  "help": "Rate, was ich zeichne. Sag ich gebe auf für die Antwort, noch ein Strich für einen Tipp, oder wie ist der Stand.",
+  "teach_where": "Wir waren bei Schritt {step}.",
+  "teach_help": "Sag weiter, um weiterzumachen, nochmal, um einen Schritt noch einmal zu hören, oder zurück für den vorigen.",
+  "panel_who": "Wer spielt mit?",
+  "panel_points": "Punkte"
+ },
+ "give_up": [
+  "ich gebe auf",
+  "gebe auf",
+  "passe",
+  "keine ahnung",
+  "ich weiß nicht",
+  "weiß nicht",
+  "sag es mir",
+  "zeig es mir"
+ ],
+ "repeat": [
+  "nochmal",
+  "noch einmal",
+  "wiederholen",
+  "sag das nochmal",
+  "was hast du gesagt"
+ ],
+ "back": [
+  "zurück",
+  "geh zurück",
+  "der vorige",
+  "vorige"
+ ],
+ "quit": [
+  "abbrechen",
+  "spiel beenden",
+  "aufhören",
+  "hör auf zu zeichnen"
+ ],
+ "restart": [
+  "von vorne",
+  "neues spiel",
+  "noch mal von vorne"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "more": [
+  "noch ein strich",
+  "noch einen strich",
+  "mehr striche",
+  "einen tipp",
+  "gib mir einen tipp",
+  "zeichne mehr"
+ ],
+ "same_as_last": [
+  "dieselben wie letztes mal",
+  "wie letztes mal",
+  "die gleichen",
+  "dieselben"
+ ],
+ "just_me": [
+  "nur ich",
+  "nur mich",
+  "ich allein",
+  "sonst keiner",
+  "nur einer"
+ ],
+ "me": [
+  "ich",
+  "mich"
+ ],
+ "filler": [
+  "das sind",
+  "wir sind",
+  "es spielen",
+  "spielt",
+  "spielen",
+  "mit",
+  "und auch",
+  "ok",
+  "okay"
+ ],
+ "and_words": [
+  "und",
+  "plus"
+ ],
+ "score_q": [
+  "wie ist der stand",
+  "der stand",
+  "wer führt",
+  "wer gewinnt",
+  "punkte"
+ ],
+ "turn_q": [
+  "wer ist dran",
+  "wer ist der nächste",
+  "wer kommt"
+ ],
+ "help": [
+  "hilfe",
+  "was soll ich sagen",
+  "wie geht das"
+ ],
+ "rules_page": [
+  "Emkay zeichnet Strich für Strich. Rate, sobald du weißt, was es ist.",
+  "Ein falscher Tipp gibt einen Strich mehr; ein naher Tipp gibt nah dran!",
+  "Je weniger Striche, desto mehr Punkte: einen für jeden Strich, der nicht nötig war, und einen für den Tipp.",
+  "Mit mehreren Spielern ist jedes Bild der nächste dran. Sag einen Namen mit dem Tipp, dann bekommt dieser Spieler die Punkte.",
+  "Sag ich gebe auf für die Antwort, noch ein Strich für einen Tipp, oder wie ist der Stand.",
+  "Bring mir bei, eine Katze zu zeichnen: Emkay zeichnet Teil für Teil, den Teil für jetzt in Blau, und du zeichnest auf Papier mit."
+ ]
+}

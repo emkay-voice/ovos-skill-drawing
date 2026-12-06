@@ -1,0 +1,203 @@
+{
+ "lang": "eu-ES",
+ "title": "Marraztu eta asmatu",
+ "names": [
+  "marraztu eta asmatu",
+  "marrazki jokoa",
+  "asmatu marrazkia"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Zer marrazten ari naiz?",
+   "Zer izango da?",
+   "Asmatzen duzu zer den?",
+   "Zer dela uste duzu?"
+  ],
+  "no": [
+   "Ez.",
+   "Ezta.",
+   "Eeeez.",
+   "Ezta gutxiago ere.",
+   "Ez, saiatu berriro.",
+   "Hotz.",
+   "Gaizki."
+  ],
+  "close": [
+   "Ia!",
+   "Oso gertu!",
+   "Bero!",
+   "Gertu!"
+  ],
+  "right": [
+   "Bai! {name}! {points} puntu.",
+   "Zuzen! {name}. {points} puntu irabazi dituzu.",
+   "Bai, {name} da! {points} puntu zuretzat."
+  ],
+  "reveal": [
+   "Hau zen: {name}.",
+   "Erantzuna hau zen: {name}."
+  ],
+  "voice_line": [
+   "Orain {part}: {shape}.",
+   "Marrazten dut {part}: {shape}."
+  ],
+  "voice_part": [
+   "Orain {part} marrazten dut.",
+   "Hor dator {part}."
+  ],
+  "teach_start": "Gaurko marrazkia: {name}. Hartu arkatz bat eta paper bat. Zati bat marraztuko dut aldi bakoitzean, eta zuk nirekin marraztuko duzu. Esan berriro urrats bat berriro entzun nahi baduzu.",
+  "step_first": [
+   "Hasi {part} marrazten: {shape}.",
+   "Lehenik, {part}: {shape}."
+  ],
+  "step": [
+   "Orain {part}: {shape}.",
+   "Gero, {part}: {shape}."
+  ],
+  "step_last": [
+   "Azkenik, {part}: {shape}.",
+   "Azken zatia, {part}: {shape}."
+  ],
+  "step_part": [
+   "Orain marraztu {part}.",
+   "Gero {part}, nire marrazkian bezala."
+  ],
+  "teach_done": [
+   "Hor dago! Marrazkia amaituta dago. Oso ondo!",
+   "Eginda! Orain zuk ere marraztu duzu. Polita!"
+  ],
+  "teach_unknown": "Oraindik ez dakit {thing} marrazten. Hauek marraztu ditzaket, adibidez: {examples}, eta beste asko.",
+  "what_can": "{count} gauza marraztu ditzaket: {categories}. Adibidez: {examples}. Esan marraztu eta asmatu jolasteko, edo irakatsi marrazten nirekin marrazteko.",
+  "finished_solo": [
+   "Hori zen azken marrazkia. Guztira {points} puntu dituzu.",
+   "Jokoa amaitu da. {points} puntu! Nik ondo marraztuta, zuk ondo asmatuta."
+  ],
+  "welcome_back": "Ongi etorri berriro.",
+  "bye": "Jokoa gordeta dago. Esan jolastu marraztu eta asmatu jarraitzeko.",
+  "list": "{items} eta {last}",
+  "rules": "Marraz marra marrazten dut, eta zuek asmatzen duzue. Zenbat eta marra gutxiago, orduan eta puntu gehiago.",
+  "setup_ask": "Nor dago jolasten? Esan zuen izenak, adibidez Ane, Peru eta ni. Edo ni bakarrik.",
+  "setup_ask_again": "Azkenekoz {last} izan zineten. Esan azkenekoan bezala, edo nor dagoen jolasten.",
+  "setup_again": "Esan nor dagoen jolasten, adibidez Ane, Peru eta ni. Edo ni bakarrik.",
+  "players_are": "Jolasten: {names}.",
+  "me_name": "Zu",
+  "turn": [
+   "{name}, zure txanda. Zer marrazten ari naiz?",
+   "Zure txanda, {name}. Zer da?"
+  ],
+  "right_player": [
+   "Bai! {name}! {points} puntu {player}rentzat.",
+   "Zuzen, {player}! {name} da. {points} puntu."
+  ],
+  "score_line": "Markagailua: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "{points} puntu dituzu.",
+  "winner": "{name} irabazle, {points} punturekin! Oso ondo!",
+  "draw_game": "Berdinketa: {names}, {points} puntu bakoitzak!",
+  "where": "{total} marrazkitik {number}.ean gaude.",
+  "help": "Asmatu zer marrazten dudan. Esan amore ematen dut erantzuna ikusteko, beste marra bat pista baterako, edo nola doa markagailua.",
+  "teach_where": "{step}. urratsean geunden.",
+  "teach_help": "Esan hurrengoa jarraitzeko, berriro urrats bat berriro entzuteko, edo atzera aurrekorako.",
+  "panel_who": "Nor dago jolasten?",
+  "panel_points": "puntu"
+ },
+ "give_up": [
+  "amore ematen dut",
+  "pasatzen dut",
+  "ez dakit",
+  "ideiarik ez",
+  "esan iezadazu",
+  "erakutsi"
+ ],
+ "repeat": [
+  "berriro",
+  "errepikatu",
+  "esan berriro",
+  "beste behin",
+  "zer esan duzu"
+ ],
+ "back": [
+  "atzera",
+  "itzuli atzera",
+  "aurrekoa"
+ ],
+ "quit": [
+  "utzi",
+  "gelditu jokoa",
+  "amaitu jokoa",
+  "utzi marrazteari"
+ ],
+ "restart": [
+  "hasi berriro",
+  "joko berria",
+  "hasieratik"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zein dira arauak",
+  "arauak"
+ ],
+ "more": [
+  "beste marra bat",
+  "marra bat gehiago",
+  "marra gehiago",
+  "pista bat",
+  "eman pista bat",
+  "marraztu gehiago"
+ ],
+ "same_as_last": [
+  "azkenekoan bezala",
+  "berdinak",
+  "aurrekoan bezala",
+  "jokalari berak"
+ ],
+ "just_me": [
+  "ni bakarrik",
+  "neu bakarrik",
+  "inor ez",
+  "bat bakarrik"
+ ],
+ "me": [
+  "ni",
+  "neu"
+ ],
+ "filler": [
+  "dira",
+  "gara",
+  "jolasten",
+  "dago",
+  "daude",
+  "ere bai",
+  "ados",
+  "ok"
+ ],
+ "and_words": [
+  "eta",
+  "gehi"
+ ],
+ "score_q": [
+  "nola doa markagailua",
+  "markagailua",
+  "nor ari da irabazten",
+  "nork irabazten du",
+  "puntuak"
+ ],
+ "turn_q": [
+  "noren txanda",
+  "nor da hurrengoa"
+ ],
+ "help": [
+  "laguntza",
+  "zer esan behar dut",
+  "nola dabil"
+ ],
+ "rules_page": [
+  "Emkayk marraz marra marrazten du. Asmatu zer den jakin bezain laster.",
+  "Erantzun okerrak beste marra bat ematen du; gertukoak ia!",
+  "Zenbat eta marra gutxiago, orduan eta puntu gehiago: bat behar izan ez den marra bakoitzeko, eta bat erantzunagatik.",
+  "Jokalari gehiagorekin, marrazki bakoitza hurrengoaren txanda da. Esan izen bat erantzunarekin, puntuak jokalari horri emateko.",
+  "Esan amore ematen dut erantzuna ikusteko, beste marra bat pista baterako, edo nola doa markagailua.",
+  "Irakatsi katu bat marrazten: Emkayk zatiz zati marrazten du, oraingoa urdinez, eta zuk paperean marrazten duzu berarekin."
+ ]
+}

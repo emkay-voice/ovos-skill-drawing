@@ -1,0 +1,240 @@
+{
+ "lang": "en-US",
+ "title": "Draw and Guess",
+ "names": [
+  "draw and guess",
+  "drawing game",
+  "guess the drawing",
+  "drawing guessing game"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "What am I drawing?",
+   "What's this going to be?",
+   "Can you guess what it is?",
+   "What do you think it is?"
+  ],
+  "no": [
+   "No.",
+   "Nope.",
+   "Noooo.",
+   "Not at all.",
+   "No, try again.",
+   "Cold.",
+   "Nah.",
+   "Wrong.",
+   "Nope, not that."
+  ],
+  "close": [
+   "Close!",
+   "Very close!",
+   "Warm!",
+   "Almost!",
+   "Ooh, close!",
+   "Getting warmer!"
+  ],
+  "right": [
+   "Yes! {name}! {points} points.",
+   "That's it! {name}. You get {points} points.",
+   "Right! {name}! {points} points for you.",
+   "Yes! It's {name}. {points} points."
+  ],
+  "reveal": [
+   "It was {name}.",
+   "The answer was {name}.",
+   "It was supposed to be {name}."
+  ],
+  "voice_line": [
+   "I'm drawing {shape} for {part}.",
+   "Now {shape} for {part}.",
+   "Here comes {shape} for {part}.",
+   "Then {shape} for {part}."
+  ],
+  "voice_part": [
+   "Now I'm drawing {part}.",
+   "Here comes {part}."
+  ],
+  "teach_start": [
+   "Today's drawing: {name}. Get a pencil and some paper. I'll draw one part at a time, and you draw along. Say again if you want to hear a step once more.",
+   "Let's draw! Today's drawing is: {name}. Find a pencil and paper, and draw along with me, one part at a time."
+  ],
+  "step_first": [
+   "Start with {shape} for {part}.",
+   "First, {shape} for {part}.",
+   "We begin with {shape} for {part}."
+  ],
+  "step": [
+   "Now {shape} for {part}.",
+   "Then {shape} for {part}.",
+   "Next, {shape} for {part}.",
+   "Draw {shape} for {part}."
+  ],
+  "step_last": [
+   "Last, {shape} for {part}.",
+   "And to finish, {shape} for {part}.",
+   "The last part: {shape} for {part}."
+  ],
+  "step_part": [
+   "Now draw {part}.",
+   "Next, {part}.",
+   "Then {part}, just like on my drawing."
+  ],
+  "teach_done": [
+   "There! The drawing is finished. Well done!",
+   "Done! Now you've drawn it too. Nice work!",
+   "That's it, the drawing is finished. Hold it up and compare with mine!"
+  ],
+  "teach_unknown": [
+   "I can't draw {thing} yet. I can draw things like {examples}, and many more.",
+   "{thing} isn't one of my drawings yet. Try {examples}."
+  ],
+  "what_can": "I can draw {count} things: {categories}. For example {examples}. Say draw and guess to play, or teach me to draw to draw along.",
+  "finished_solo": [
+   "That was the last drawing. You got {points} points in all.",
+   "That's the end of the game. {points} points! Well drawn by me, well guessed by you."
+  ],
+  "welcome_back": "Welcome back.",
+  "bye": "The game is saved. Say play draw and guess to go on.",
+  "list": "{items} and {last}",
+  "rules": "I draw a line at a time, and you guess. The fewer lines it takes, the more points.",
+  "setup_ask": "Who is playing? Say your names, for example Anna, Peter and me. Or just me.",
+  "setup_ask_again": "Last time it was {last}. Say the same as last time, or who is playing.",
+  "setup_again": "Say who is playing, for example Anna, Peter and me. Or just me.",
+  "players_are": "Playing: {names}.",
+  "me_name": "You",
+  "turn": [
+   "{name}, your turn. What am I drawing?",
+   "Over to you, {name}. What is it?"
+  ],
+  "right_player": [
+   "Yes! {name}! {points} points to {player}.",
+   "Right, {player}! It's {name}. {points} points."
+  ],
+  "score_line": "The score: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "You have {points} points.",
+  "winner": "{name} wins with {points} points! Well guessed!",
+  "draw_game": "It's a draw: {names}, with {points} points each!",
+  "where": "We are at drawing {number} of {total}.",
+  "help": "Guess what I draw. Say I give up to see the answer, one more line for a hint, or what's the score.",
+  "teach_where": "We were at step {step}.",
+  "teach_help": "Say next to go on, again to hear a step once more, or back for the one before.",
+  "panel_who": "Who is playing?",
+  "panel_points": "points"
+ },
+ "give_up": [
+  "i give up",
+  "give up",
+  "pass",
+  "no idea",
+  "i don't know",
+  "dunno",
+  "tell me",
+  "show me",
+  "i have no idea"
+ ],
+ "repeat": [
+  "again",
+  "repeat",
+  "say it again",
+  "once more",
+  "what did you say",
+  "pardon"
+ ],
+ "back": [
+  "go back",
+  "back",
+  "previous",
+  "the one before"
+ ],
+ "quit": [
+  "cancel",
+  "stop the game",
+  "quit",
+  "end the game",
+  "stop drawing"
+ ],
+ "restart": [
+  "start over",
+  "new game",
+  "from the beginning"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "more": [
+  "one more line",
+  "another line",
+  "more lines",
+  "a hint",
+  "give me a hint",
+  "draw more"
+ ],
+ "same_as_last": [
+  "the same as last time",
+  "same as last time",
+  "the same players",
+  "same again"
+ ],
+ "just_me": [
+  "just me",
+  "only me",
+  "me alone",
+  "nobody else",
+  "just one"
+ ],
+ "me": [
+  "me",
+  "i",
+  "myself"
+ ],
+ "filler": [
+  "it's",
+  "it is",
+  "we are",
+  "we're",
+  "playing",
+  "is",
+  "are",
+  "with",
+  "the",
+  "players",
+  "and also",
+  "ok",
+  "okay"
+ ],
+ "and_words": [
+  "and",
+  "plus"
+ ],
+ "score_q": [
+  "what's the score",
+  "what is the score",
+  "who is winning",
+  "who's winning",
+  "the score",
+  "points"
+ ],
+ "turn_q": [
+  "whose turn",
+  "who is next",
+  "who's next"
+ ],
+ "help": [
+  "help",
+  "what do i say",
+  "how does it work"
+ ],
+ "rules_page": [
+  "Emkay draws a line at a time. Guess as soon as you know what it is.",
+  "A wrong guess gives one more line; a near one gets close!",
+  "The fewer lines it takes, the more points: one for every line not needed, and one for the guess.",
+  "With more players, each drawing is the next player's turn. Say a name with a guess to give the points to that player.",
+  "Say I give up to see the answer, one more line for a hint, or what's the score.",
+  "Teach me to draw a cat: Emkay draws one part at a time, the part to draw now in blue, and you draw along on paper."
+ ]
+}

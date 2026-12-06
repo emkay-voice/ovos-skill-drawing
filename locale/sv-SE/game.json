@@ -1,0 +1,218 @@
+{
+ "lang": "sv-SE",
+ "title": "Rita och gissa",
+ "names": [
+  "rita och gissa",
+  "ritspel",
+  "gissa teckningen",
+  "ritlek"
+ ],
+ "say": {
+  "intro": "",
+  "what_is_it": [
+   "Vad ritar jag?",
+   "Vad kan det bli?",
+   "Kan du gissa vad det är?",
+   "Vad tror du att det är?"
+  ],
+  "no": [
+   "Nej.",
+   "Nope.",
+   "Neeej.",
+   "Inte alls.",
+   "Nej, försök igen.",
+   "Kallt.",
+   "Fel."
+  ],
+  "close": [
+   "Nära!",
+   "Väldigt nära!",
+   "Varmt!",
+   "Nästan!"
+  ],
+  "right": [
+   "Ja! {name}! {points} poäng.",
+   "Rätt! {name}. Du får {points} poäng.",
+   "Ja, det är {name}! {points} poäng till dig."
+  ],
+  "reveal": [
+   "Det var {name}.",
+   "Svaret var {name}.",
+   "Det skulle föreställa {name}."
+  ],
+  "voice_line": [
+   "Jag ritar {shape} för {part}.",
+   "Nu {shape} för {part}.",
+   "Här kommer {shape} för {part}."
+  ],
+  "voice_part": [
+   "Nu ritar jag {part}.",
+   "Här kommer {part}."
+  ],
+  "teach_start": [
+   "Dagens teckning är: {name}. Ta fram en penna och ett papper. Jag ritar en del i taget, och du ritar med. Säg igen om du vill höra ett steg en gång till.",
+   "Nu ritar vi! Dagens teckning är: {name}. Ta papper och penna och rita med, en del i taget."
+  ],
+  "step_first": [
+   "Börja med {shape} för {part}.",
+   "Först {shape} för {part}."
+  ],
+  "step": [
+   "Nu {shape} för {part}.",
+   "Sedan {shape} för {part}.",
+   "Rita {shape} för {part}."
+  ],
+  "step_last": [
+   "Till sist {shape} för {part}.",
+   "Den sista delen: {shape} för {part}."
+  ],
+  "step_part": [
+   "Rita nu {part}.",
+   "Sedan {part}, precis som på min teckning."
+  ],
+  "teach_done": [
+   "Så där! Teckningen är klar. Bra ritat!",
+   "Klart! Nu har du också ritat den. Snyggt!"
+  ],
+  "teach_unknown": "{thing} kan jag inte rita än. Jag kan till exempel rita: {examples}, och många fler.",
+  "what_can": "Jag kan rita {count} saker: {categories}. Till exempel: {examples}. Säg rita och gissa för att spela, eller lär mig att rita för att rita med.",
+  "finished_solo": [
+   "Det var den sista teckningen. Du fick {points} poäng sammanlagt.",
+   "Spelet är slut. {points} poäng! Bra ritat av mig, bra gissat av dig."
+  ],
+  "welcome_back": "Välkommen tillbaka.",
+  "bye": "Spelet är sparat. Säg spela rita och gissa för att fortsätta.",
+  "list": "{items} och {last}",
+  "rules": "Jag ritar ett streck i taget, och ni gissar. Ju färre streck, desto fler poäng.",
+  "setup_ask": "Vilka spelar? Säg era namn, till exempel Anna, Peter och jag. Eller bara jag.",
+  "setup_ask_again": "Förra gången var det {last}. Säg samma som förra gången, eller vilka som spelar.",
+  "setup_again": "Säg vilka som spelar, till exempel Anna, Peter och jag. Eller bara jag.",
+  "players_are": "Med i spelet: {names}.",
+  "me_name": "Du",
+  "turn": [
+   "{name}, din tur. Vad ritar jag?",
+   "Din tur, {name}. Vad är det?"
+  ],
+  "right_player": [
+   "Ja! {name}! {points} poäng till {player}.",
+   "Rätt, {player}! Det är {name}. {points} poäng."
+  ],
+  "score_line": "Ställningen: {scores}.",
+  "player_points": "{name} {points}",
+  "score_solo": "Du har {points} poäng.",
+  "winner": "{name} vinner med {points} poäng! Bra gissat!",
+  "draw_game": "Oavgjort: {names}, med {points} poäng var!",
+  "where": "Vi är på teckning {number} av {total}.",
+  "help": "Gissa vad jag ritar. Säg jag ger upp för att se svaret, ett streck till för en ledtråd, eller hur står det.",
+  "teach_where": "Vi var på steg {step}.",
+  "teach_help": "Säg nästa för att fortsätta, igen för att höra ett steg en gång till, eller tillbaka för det förra.",
+  "panel_who": "Vilka spelar?",
+  "panel_points": "poäng"
+ },
+ "give_up": [
+  "jag ger upp",
+  "ger upp",
+  "pass",
+  "ingen aning",
+  "jag vet inte",
+  "vet inte",
+  "säg det",
+  "visa mig"
+ ],
+ "repeat": [
+  "igen",
+  "upprepa",
+  "säg det igen",
+  "en gång till",
+  "vad sa du"
+ ],
+ "back": [
+  "tillbaka",
+  "gå tillbaka",
+  "den förra",
+  "förra"
+ ],
+ "quit": [
+  "avbryt",
+  "stoppa spelet",
+  "sluta",
+  "avsluta spelet",
+  "sluta rita"
+ ],
+ "restart": [
+  "börja om",
+  "nytt spel",
+  "från början"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vilka är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "more": [
+  "ett streck till",
+  "ett streck mer",
+  "fler streck",
+  "en ledtråd",
+  "ge mig en ledtråd",
+  "rita mer"
+ ],
+ "same_as_last": [
+  "samma som förra gången",
+  "samma som sist",
+  "samma spelare",
+  "samma igen"
+ ],
+ "just_me": [
+  "bara jag",
+  "bara mig",
+  "jag själv",
+  "ingen annan",
+  "bara en"
+ ],
+ "me": [
+  "jag",
+  "mig"
+ ],
+ "filler": [
+  "det är",
+  "vi är",
+  "spelar",
+  "är",
+  "med",
+  "också",
+  "ok",
+  "okej",
+  "spelarna"
+ ],
+ "and_words": [
+  "och",
+  "plus"
+ ],
+ "score_q": [
+  "hur står det",
+  "ställningen",
+  "vem leder",
+  "vem vinner",
+  "poäng"
+ ],
+ "turn_q": [
+  "vems tur",
+  "vem är nästa",
+  "vem ska"
+ ],
+ "help": [
+  "hjälp",
+  "vad ska jag säga",
+  "hur fungerar det"
+ ],
+ "rules_page": [
+  "Emkay ritar ett streck i taget. Gissa så fort du vet vad det är.",
+  "En fel gissning ger ett streck till; en gissning nära ger nära!",
+  "Ju färre streck, desto fler poäng: ett för varje streck som inte behövdes, och ett för gissningen.",
+  "Är ni flera är varje teckning nästa spelares tur. Säg ett namn med en gissning, så får den spelaren poängen.",
+  "Säg jag ger upp för att se svaret, ett streck till för en ledtråd, eller hur står det.",
+  "Lär mig att rita en katt: Emkay ritar en del i taget, delen du ska rita nu i blått, och du ritar med på papper."
+ ]
+}
