@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-drawing.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-drawing",
+  "package_name": "ovos-skill-drawing",
+  "pip_spec": "ovos-skill-drawing",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Tegn og gæt",
+  "description": "Tegn og gæt - Emkay tegner en streg ad gangen, og du gætter, hvad det er - og en tegnelærer, der tegner en del ad gangen, mens du tegner med. Over 200 tegninger: dyr, mad, ting i hjemmet, køretøjer, natur, bygninger, kendte steder, ting man gør, personer og højtider. Virker også uden skærm.",
+  "examples": [
+    "lad os spille tegn og gæt",
+    "gæt tegningen",
+    "tegn og gæt med dyr",
+    "lær mig at tegne en kat",
+    "hvordan tegner man eiffeltårnet",
+    "hvad kan du tegne"
+  ],
+  "tags": [
+    "tegning",
+    "tegn og gæt",
+    "spil",
+    "lærer",
+    "børn",
+    "familie",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png"
+}

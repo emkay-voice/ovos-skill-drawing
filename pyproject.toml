@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-drawing"
+version = "0.1.0a1"
+description = "Draw and guess - Emkay draws a line at a time and you guess - and a drawing teacher you draw along with. Over 200 drawings, works without a screen too."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "drawing", "draw and guess", "pictionary", "game", "teacher", "kids", "family"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Games/Entertainment",
+    "Topic :: Education",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-drawing"
+Issues = "https://github.com/emkay-voice/ovos-skill-drawing/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-drawing.emkay-voice" = "ovos_skill_drawing:DrawingSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_drawing"]
+
+[tool.setuptools.package-dir]
+ovos_skill_drawing = ""
+
+[tool.setuptools.package-data]
+ovos_skill_drawing = ["locale/**/*", "drawings/*.json", "*.png", "*.svg"]
