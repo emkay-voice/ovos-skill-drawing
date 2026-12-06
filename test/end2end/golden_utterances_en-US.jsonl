@@ -1,0 +1,39 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "let's play draw and guess", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "play draw and guess", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "start draw and guess", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "draw and guess", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "guess the drawing", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "let's guess drawings", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "draw something and i'll guess", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "draw something for me to guess", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "play a drawing game", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "let's play a drawing game", "lang": "en-US", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "draw and guess with animal", "lang": "en-US", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "play draw and guess with animal", "lang": "en-US", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "let's guess animal", "lang": "en-US", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "guess drawings of animal", "lang": "en-US", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "draw animal and i'll guess", "lang": "en-US", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "draw and guess animal", "lang": "en-US", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teach me to draw", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teach me drawing", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "give me a drawing lesson", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "drawing lesson", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "i want to learn to draw", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "can you teach me to draw", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "let's draw together", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "draw with me", "lang": "en-US", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teach me to draw a cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teach me to draw an cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teach me to draw cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "how do i draw a cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "how do i draw an cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "how do i draw cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "how do you draw a cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "show me how to draw a cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "show me how to draw cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "let's draw a cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "let's draw cat", "lang": "en-US", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "what can you draw", "lang": "en-US", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "which drawings do you know", "lang": "en-US", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "what drawings can you make", "lang": "en-US", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "what can you teach me to draw", "lang": "en-US", "intent_label": "what_can.intent"}

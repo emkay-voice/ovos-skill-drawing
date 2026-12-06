@@ -1,0 +1,33 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "la oss spille tegn og gjett", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spill tegn og gjett", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "start tegn og gjett", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tegn og gjett", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gjett tegningen", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "la oss gjette tegninger", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tegn noe så gjetter jeg", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spill et tegnespill", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gjett hva jeg tegner", "lang": "nb-NO", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tegn og gjett med dyr", "lang": "nb-NO", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spill tegn og gjett med dyr", "lang": "nb-NO", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "la oss gjette dyr", "lang": "nb-NO", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gjett tegninger av dyr", "lang": "nb-NO", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tegn dyr så gjetter jeg", "lang": "nb-NO", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lær meg å tegne", "lang": "nb-NO", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gi meg en tegnetime", "lang": "nb-NO", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tegnetime", "lang": "nb-NO", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "jeg vil lære å tegne", "lang": "nb-NO", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "kan du lære meg å tegne", "lang": "nb-NO", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "la oss tegne sammen", "lang": "nb-NO", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tegn med meg", "lang": "nb-NO", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lær meg å tegne en katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lær meg å tegne et katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lær meg å tegne katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hvordan tegner man en katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hvordan tegner man et katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hvordan tegner man katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "vis meg hvordan man tegner en katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "la oss tegne en katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "la oss tegne katt", "lang": "nb-NO", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hva kan du tegne", "lang": "nb-NO", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hvilke tegninger kan du", "lang": "nb-NO", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hva kan du lære meg å tegne", "lang": "nb-NO", "intent_label": "what_can.intent"}

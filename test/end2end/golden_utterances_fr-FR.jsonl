@@ -1,0 +1,33 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "jouons à dessine et devine", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "joue à dessine et devine", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lance dessine et devine", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessine et devine", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "devine le dessin", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "devinons des dessins", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessine quelque chose et je devine", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "jouons à un jeu de dessin", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "devine ce que je dessine", "lang": "fr-FR", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessine et devine avec animaux", "lang": "fr-FR", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "joue à dessine et devine avec animaux", "lang": "fr-FR", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "devinons animaux", "lang": "fr-FR", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "devine des dessins de animaux", "lang": "fr-FR", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessine animaux et je devine", "lang": "fr-FR", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "apprends moi à dessiner", "lang": "fr-FR", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "donne moi un cours de dessin", "lang": "fr-FR", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "cours de dessin", "lang": "fr-FR", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "je veux apprendre à dessiner", "lang": "fr-FR", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tu peux m'apprendre à dessiner", "lang": "fr-FR", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessinons ensemble", "lang": "fr-FR", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessine avec moi", "lang": "fr-FR", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "apprends moi à dessiner un chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "apprends moi à dessiner une chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "apprends moi à dessiner chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "comment on dessine un chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "comment on dessine une chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "comment dessiner chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "montre moi comment dessiner un chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessinons un chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "dessinons chat", "lang": "fr-FR", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "qu'est ce que tu sais dessiner", "lang": "fr-FR", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "quels dessins connais tu", "lang": "fr-FR", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "que peux tu m'apprendre à dessiner", "lang": "fr-FR", "intent_label": "what_can.intent"}

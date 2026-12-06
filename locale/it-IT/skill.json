@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-drawing.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-drawing",
+  "package_name": "ovos-skill-drawing",
+  "pip_spec": "ovos-skill-drawing",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Disegna e indovina",
+  "description": "Disegna e indovina – Emkay disegna una linea alla volta e tu indovini cos'è – e un insegnante di disegno che disegna una parte alla volta mentre tu disegni con lui. Oltre 200 disegni. Funziona anche senza schermo.",
+  "examples": [
+    "giochiamo a disegna e indovina",
+    "indovina il disegno",
+    "disegna e indovina con animali",
+    "insegnami a disegnare un gatto",
+    "cosa sai disegnare"
+  ],
+  "tags": [
+    "disegno",
+    "disegna e indovina",
+    "gioco",
+    "insegnante",
+    "bambini",
+    "famiglia",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png"
+}

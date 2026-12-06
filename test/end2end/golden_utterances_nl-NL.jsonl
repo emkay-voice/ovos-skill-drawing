@@ -1,0 +1,31 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "laten we tekenen en raden spelen", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "speel tekenen en raden", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "start tekenen en raden", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tekenen en raden", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "raad de tekening", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "laten we tekeningen raden", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teken iets dan raad ik", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "speel een tekenspel", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "raad wat ik teken", "lang": "nl-NL", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tekenen en raden met dieren", "lang": "nl-NL", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "speel tekenen en raden met dieren", "lang": "nl-NL", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "laten we dieren raden", "lang": "nl-NL", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "raad tekeningen van dieren", "lang": "nl-NL", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teken dieren dan raad ik", "lang": "nl-NL", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "leer me tekenen", "lang": "nl-NL", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "geef me een tekenles", "lang": "nl-NL", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "tekenles", "lang": "nl-NL", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ik wil leren tekenen", "lang": "nl-NL", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "kun je me leren tekenen", "lang": "nl-NL", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "laten we samen tekenen", "lang": "nl-NL", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "teken met me", "lang": "nl-NL", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "leer me een kat tekenen", "lang": "nl-NL", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "leer me kat tekenen", "lang": "nl-NL", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hoe teken je een kat", "lang": "nl-NL", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hoe teken je kat", "lang": "nl-NL", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "laat zien hoe je een kat tekent", "lang": "nl-NL", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "laten we een kat tekenen", "lang": "nl-NL", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "laten we kat tekenen", "lang": "nl-NL", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "wat kun je tekenen", "lang": "nl-NL", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "welke tekeningen ken je", "lang": "nl-NL", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "wat kun je me leren tekenen", "lang": "nl-NL", "intent_label": "what_can.intent"}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-drawing.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-drawing",
+  "package_name": "ovos-skill-drawing",
+  "pip_spec": "ovos-skill-drawing",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dibuixa i endevina",
+  "description": "Dibuixa i endevina – l'Emkay dibuixa línia a línia i tu endevines què és – i un professor de dibuix que dibuixa part per part mentre tu dibuixes amb ell. Més de 200 dibuixos. Funciona també sense pantalla.",
+  "examples": [
+    "juguem a dibuixa i endevina",
+    "endevina el dibuix",
+    "dibuixa i endevina amb animals",
+    "ensenya'm a dibuixar un gat",
+    "què saps dibuixar"
+  ],
+  "tags": [
+    "dibuix",
+    "dibuixa i endevina",
+    "joc",
+    "professor",
+    "nens",
+    "família",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png"
+}

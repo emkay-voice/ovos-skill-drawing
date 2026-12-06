@@ -1,0 +1,33 @@
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "låt oss spela rita och gissa", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spela rita och gissa", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "starta rita och gissa", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "rita och gissa", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gissa teckningen", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "låt oss gissa teckningar", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "rita något så gissar jag", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spela ett ritspel", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gissa vad jag ritar", "lang": "sv-SE", "intent_label": "play.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "rita och gissa med djur", "lang": "sv-SE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "spela rita och gissa med djur", "lang": "sv-SE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "låt oss gissa djur", "lang": "sv-SE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "gissa teckningar av djur", "lang": "sv-SE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "rita djur så gissar jag", "lang": "sv-SE", "intent_label": "play_category.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lär mig att rita", "lang": "sv-SE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ge mig en ritlektion", "lang": "sv-SE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "ritlektion", "lang": "sv-SE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "jag vill lära mig att rita", "lang": "sv-SE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "kan du lära mig att rita", "lang": "sv-SE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "låt oss rita tillsammans", "lang": "sv-SE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "rita med mig", "lang": "sv-SE", "intent_label": "teach.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lär mig att rita en katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lär mig att rita ett katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "lär mig att rita katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hur ritar man en katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hur ritar man ett katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "hur ritar man katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "visa mig hur man ritar en katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "låt oss rita en katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "låt oss rita katt", "lang": "sv-SE", "intent_label": "teach_thing.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "vad kan du rita", "lang": "sv-SE", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "vilka teckningar kan du", "lang": "sv-SE", "intent_label": "what_can.intent"}
+{"skill_id": "ovos-skill-drawing.emkay-voice", "utterance": "vad kan du lära mig att rita", "lang": "sv-SE", "intent_label": "what_can.intent"}

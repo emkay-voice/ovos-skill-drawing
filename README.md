@@ -35,7 +35,12 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 ## Languages
 
-English and Danish, written by hand. More will come through OVOS Localize.
+All of Emkay's languages: English, Danish, German, Dutch, French, Spanish,
+Italian, Portuguese (Brazil and Portugal), Catalan, Galician, Basque, Swedish
+and Norwegian Bokmål. English and Danish are written by hand; the others are
+machine translated – names, close guesses and the teacher's words included –
+and Swedish and Norwegian have only been loosely read through by a native
+Dane. Corrections are very welcome, here or through OVOS Localize.
 
 ## Draw and guess
 
