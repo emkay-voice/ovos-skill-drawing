@@ -11,7 +11,7 @@ license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
 maintainers = [{name = "Andreas Lorensen"}]
 requires-python = ">=3.10"
-keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "drawing", "draw and guess", "pictionary", "game", "teacher", "kids", "family"]
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "drawing", "draw and guess", "game", "teacher", "kids", "family"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "License :: OSI Approved :: Apache Software License",
