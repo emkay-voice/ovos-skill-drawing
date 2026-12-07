@@ -44,6 +44,8 @@ start, stop or throw away the saved game.
 | `layout` | auto | The screen standing or lying – auto asks the screen |
 | `describe_lines` | off | Also say what is drawn when there is a screen |
 
+Guesses are heard without the wake word the whole time a drawing is on – the listener's hybrid mode, through [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening).
+
 ## Languages
 
 All of Emkay's languages: English, Danish, German, Dutch, French, Spanish,

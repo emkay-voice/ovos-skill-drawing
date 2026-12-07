@@ -50,6 +50,7 @@ class DrawingSkill(BoardGameSkill):
     BACKGROUND = BG
     DEFAULTS = {"pictures": True, "layout": "auto", "drawings_per_player": 3, "drawings_per_round": 5,
                 "describe_lines": False, "seconds_per_line": 12, "seconds_per_step": 30}
+    REMIND = False                 # the drawing goes on by itself: guesses are heard, no reminders
 
     def __init__(self, *args, **kwargs):
         self._mode = "guess"           # what the next start is: "guess" or "teach"
@@ -243,12 +244,13 @@ class DrawingSkill(BoardGameSkill):
             self.forget_save()
             self.speak(answer)
             self.game = None
+            self.done_waiting()
             self._leave()
             self._ocp_stopped()
             return
         self.save()
         self.speak(answer, expect_response=True)
-        self._keep_active()
+        self.wait_patiently(remind=self.REMIND)
         self._wait()
 
     def end(self):
