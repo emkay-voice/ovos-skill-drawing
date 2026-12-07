@@ -21,6 +21,10 @@ only its rules (engine.py) and its picture (picture.py).
   "down" or "seven" is the game's and not another skill's. The answer to
   ovos-core is quick; the turn is played on the skill's own event.
 * "stop" (can_stop/stop) saves the game and ends it; "play <game>" goes on.
+* While a game is on, your move is heard without the wake word, however long
+  you think (ovos-patient-listening: the listener's hybrid mode, kept open),
+  with a kind "take your time" and "are you still there?" – then the game just
+  waits, saved, for the wake word. How long is the setting answer_seconds.
 * The game is saved after every turn, and on your other devices too (My
   Emkay sync).
 * The picture is drawn for a lying or a standing screen, as the screen says
@@ -44,6 +48,7 @@ import unicodedata
 from pathlib import Path
 
 from ovos_bus_client.message import Message
+from ovos_patient_listening import PatientListening
 from ovos_utils import classproperty
 from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType, PlayerState, Playlist
 from ovos_utils.process_utils import RuntimeRequirements
@@ -99,7 +104,7 @@ def data_url(svg):
     return "data:image/svg+xml;base64," + base64.b64encode(svg.encode("utf-8")).decode("ascii")
 
 
-class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
+class BoardGameSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill):
     """Subclasses set the class names below and implement new_game, make_game,
     picture and (optionally) panel_status."""
 
@@ -110,6 +115,8 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
     ICON = ""
     BACKGROUND = "#0b1020"
     DEFAULTS = {"pictures": True, "layout": "auto"}
+    answer_seconds = 60            # quiet seconds before "take your time" (ovos-patient-listening)
+    REMIND = True                  # "take your time", "are you still there?" - not where the game goes on by itself
 
     @classproperty
     def runtime_requirements(self):
@@ -260,18 +267,12 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
         self._show()
         self.speak(opening.strip(), expect_response=True)
         self.save()
-        self._keep_active()
+        self.wait_patiently(remind=self.REMIND)
 
     def _leave(self):
         """Out of the active skills: what is said is everybody's again."""
         try:
             self.deactivate()
-        except Exception:
-            pass
-
-    def _keep_active(self):
-        try:
-            self.activate()
         except Exception:
             pass
 
@@ -282,6 +283,7 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
         if not self.game or message is None:
             return False
         utterance = (message.data.get("utterances") or [""])[0]
+        self.answered()
         self.bus.emit(message.forward(f"{self.skill_id}.turn", {"utterance": utterance}))
         return True
 
@@ -309,15 +311,17 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
             self.forget_save()
             self.speak(answer)
             self.game = None
+            self.done_waiting()
             self._leave()
             self._ocp_stopped()
             return
         self.save()
         self.speak(answer, expect_response=True)
-        self._keep_active()
+        self.wait_patiently(remind=self.REMIND)
 
     def end(self):
         self.game = None
+        self.done_waiting()
         self._leave()
         self._ocp_stopped()
         try:
@@ -371,11 +375,13 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
 
     def _ocp_pause(self, message=None):
         self.save()
+        self.done_waiting()            # paused: the wake word again until it goes on
         return True
 
     def _ocp_resume(self, message=None):
         if self.game:
             self.speak(self.game.describe(), expect_response=True)
+            self.wait_patiently(remind=self.REMIND)
         return True
 
     def _ocp_stopped(self):
@@ -413,7 +419,7 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
             self.gui.show_page("SYSTEM_ImageFrame", override_idle=True)
         self.speak(" ".join(rules), expect_response=bool(self.game))
         if self.game:
-            self._keep_active()
+            self.wait_patiently(remind=self.REMIND)
 
     # -- the control panel ----------------------------------------------------------------
 
