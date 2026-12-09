@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#D35400' width='50' height='50' style='vertical-align:bottom'/> Draw and Guess
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png' card_color='#D35400' width='50' height='50' style='vertical-align:bottom'/> Draw and Guess
 
 Emkay draws, and you guess - or Emkay teaches you to draw. Over 200
 drawings of animals, food, things at home, vehicles, nature, buildings,
@@ -10,7 +10,7 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 [![Build](https://github.com/emkay-voice/ovos-skill-drawing/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-drawing/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-drawing.svg)](https://pypi.org/project/ovos-skill-drawing/)
 
-<p align="center"><img src="docs/screens.svg" width="900" alt="Five screens: a dog being drawn - first the body, then the head, then the whole dog with the answer 'Dog' in green; the drawing teacher at step 3 of 7 of a snowman with the newest part in blue; the Eiffel tower."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/screens.svg" width="900" alt="Five screens: a dog being drawn - first the body, then the head, then the whole dog with the answer 'Dog' in green; the drawing teacher at step 3 of 7 of a snowman with the newest part in blue; the Eiffel tower."></p>
 
 ## Examples
 
@@ -129,15 +129,15 @@ guesses, the names of the parts and the shapes the teacher talks about.
 "shape.line.n": "{n} lines"
 ```
 
-All drawings are on sheets in `docs/` - [animals](docs/sheet-animals.svg),
-[food](docs/sheet-food.svg), [home](docs/sheet-home.svg),
-[clothes](docs/sheet-clothes.svg), [transport](docs/sheet-transport.svg),
-[nature](docs/sheet-nature.svg), [places](docs/sheet-places.svg),
-[famous places](docs/sheet-landmarks.svg), [things you do](docs/sheet-actions.svg),
-[people](docs/sheet-people.svg), [holidays](docs/sheet-festive.svg),
-[sport and play](docs/sheet-sport.svg) and [Emkay](docs/sheet-emkay.svg).
+All drawings are on sheets in `docs/` - [animals](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-animals.svg),
+[food](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-food.svg), [home](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-home.svg),
+[clothes](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-clothes.svg), [transport](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-transport.svg),
+[nature](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-nature.svg), [places](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-places.svg),
+[famous places](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-landmarks.svg), [things you do](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-actions.svg),
+[people](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-people.svg), [holidays](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-festive.svg),
+[sport and play](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-sport.svg) and [Emkay](https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/docs/sheet-emkay.svg).
 They are our own, drawn with `tools/draw.py` - see
-[DEVELOPMENT.md](DEVELOPMENT.md) to add one.
+[DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-drawing/blob/main/DEVELOPMENT.md) to add one.
 
 ## Category
 
