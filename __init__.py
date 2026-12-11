@@ -208,7 +208,8 @@ class DrawingSkill(BoardGameSkill):
     def play_turn(self, utterance):
         self._cancel_wait()
         super().play_turn(utterance)
-        self._wait()
+        if not self.on_break:                  # a break: the drawing waits too
+            self._wait()
 
     def _wait(self):
         """When nobody says anything: one more line, or the next step."""
@@ -235,7 +236,7 @@ class DrawingSkill(BoardGameSkill):
 
     def handle_idle(self, message=None):
         game = self.game
-        if not game:
+        if not game or self.on_break:
             return
         game.words = self._words()
         answer = game.idle()

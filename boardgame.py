@@ -24,7 +24,10 @@ only its rules (engine.py) and its picture (picture.py).
 * While a game is on, your move is heard without the wake word, however long
   you think (ovos-patient-listening: the listener's hybrid mode, kept open),
   with a kind "take your time" and "are you still there?" – then the game just
-  waits, saved, for the wake word. How long is the setting answer_seconds.
+  waits, saved, for the wake word. How long is the setting answer_seconds,
+  half as long again in calm mode.
+* "I need a break" starts a break: the game is saved and waits for "ready"
+  (ovos-patient-listening, the same as in the teachers).
 * The game is saved after every turn, and on your other devices too (My
   Emkay sync).
 * The picture is drawn for a lying or a standing screen, as the screen says
@@ -292,6 +295,15 @@ class BoardGameSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSk
             self.play_turn(message.data.get("utterance", ""))
 
     def play_turn(self, utterance):
+        turn = self.break_turn(utterance)      # "I need a break" ... "ready" (ovos-patient-listening)
+        if turn == "break":
+            self.save()
+            return
+        if turn == "back":
+            self._ocp_resume()
+            return
+        if turn:                               # on a break: only "ready" goes on
+            return
         if self.match(utterance, "quit"):
             self.save()
             self.end()
