@@ -1,0 +1,35 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.common_play.player.state:
+    when: the game is over – tells OCP, so "next", "pause" and "play" are its own again
+    data: '{state}'
+  ovos.phal.sensor.get:
+    when: at start – which way the screen stands, to draw the board for it
+    data: '{sensor_ids: [screen_orientation]}'
+  ovos.sync.get:
+    when: before offering to go on with a saved game – one may be saved on another device
+    data: '{ns: the skill id, key: game}'
+  ovos.sync.set:
+    when: the game was saved – My Emkay keeps it, so it can go on on another of the user's devices
+    data: '{ns: the skill id, key: game, value: the game}'
+listens:
+  ovos.drawing.reset:
+    does: 'control panel: ends the game on now and forgets the saved one'
+    reply: '{reset}'
+  ovos.drawing.start:
+    does: 'control panel: starts a game'
+    reply: '{started}'
+  ovos.drawing.status:
+    does: 'control panel: the game on now, or the saved one'
+    reply: '{saved, playing, …the game''s own status}'
+  ovos.drawing.stop:
+    does: 'control panel: stops the game'
+    reply: '{stopped}'
+  ovos.phal.sensor:
+    does: draws the board again when the screen is turned (screen_orientation)
+  ovos.phal.sensor.get.response:
+    does: 'the answer: the sensor values asked for'
+  ovos.sync.get.response:
+    does: 'the answer: a value saved on another of the user''s devices (My Emkay)'
