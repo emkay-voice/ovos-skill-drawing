@@ -39,7 +39,7 @@ from .picture import BG, compose
 
 IDLE = "drawing.idle"
 REMEMBER = 60
-UNANSWERED = 2          # steps a lesson without a screen says to nobody before it stops
+UNANSWERED = 2          # times it speaks to nobody before it stops: "who is playing?", a step without a screen
 
 
 class DrawingSkill(BoardGameSkill):
@@ -57,7 +57,7 @@ class DrawingSkill(BoardGameSkill):
         self._mode = "guess"           # what the next start is: "guess" or "teach"
         self._lesson = None            # the drawing a lesson asked for
         self._screen = False           # a screen shows the drawing
-        self._unanswered = 0           # steps said since somebody last said something
+        self._unanswered = 0           # times it spoke since somebody last said something
         super().__init__(*args, **kwargs)
 
     # -- what the game is ---------------------------------------------------------------
@@ -249,9 +249,9 @@ class DrawingSkill(BoardGameSkill):
         game = self.game
         if not game or self.on_break:
             return
-        if game.g["mode"] == "teach" and not self._screen:
-            # with a screen somebody may well be drawing along in silence; without one, and
-            # nobody answering, the lesson would talk to itself to the end (#9)
+        if game.g.get("setup") or (game.g["mode"] == "teach" and not self._screen):
+            # "who is playing?" would be asked for ever, and a lesson would talk to itself
+            # to the end (#9). With a screen somebody may well be drawing along in silence
             if self._unanswered >= UNANSWERED:
                 self.save()
                 self.end()

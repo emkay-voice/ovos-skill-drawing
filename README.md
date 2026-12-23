@@ -84,7 +84,8 @@ holidays, sport and play.
 Like emkay-voice's board games (it is built on the same base, `boardgame.py`),
 the game is saved after every turn - and on your other Emkays too, with My
 Emkay. "Stop" saves it; "play draw and guess" goes on where you were, with
-the same players and points. A lesson has its own save, so stopping a lesson
+the same players and points. When nobody answers who is playing, it asks
+twice more and stops. A lesson has its own save, so stopping a lesson
 doesn't lose the game, or the other way round.
 
 ## The drawing teacher

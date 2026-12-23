@@ -285,3 +285,23 @@ def test_what_to_say_to_go_on_with_a_lesson_is_understood(lang):
     said = D.normalize(load(ROOT / "locale" / lang / "game.json")["say"]["teach_bye"])
     lines = (ROOT / "locale" / lang / "teach.intent").read_text(encoding="utf-8").splitlines()
     assert any(D.normalize(x) in said for x in lines if x and "{" not in x and "(" not in x), lang
+
+
+@pytest.mark.parametrize("screen", [True, False])
+def test_who_is_playing_is_not_asked_for_ever(skill, screen):
+    skill.start()
+    skill._screen = screen
+    skill.handle_idle()
+    skill.handle_idle()
+    assert skill.game.g["setup"]
+    skill.handle_idle()
+    assert skill.game is None and "play draw and guess" in skill.said[-1]
+
+
+def test_a_game_goes_on_in_silence_once_the_players_are_known(skill):
+    skill.start()
+    skill.handle_idle()
+    skill.play_turn("just me")
+    for _ in range(3):
+        skill.handle_idle()
+    assert skill.game is not None
