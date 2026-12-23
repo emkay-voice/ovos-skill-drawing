@@ -105,6 +105,7 @@
   "where": "Vi är på teckning {number} av {total}.",
   "help": "Gissa vad jag ritar. Säg jag ger upp för att se svaret, ett streck till för en ledtråd, eller hur står det.",
   "teach_where": "Vi var på steg {step}.",
+  "teach_bye": "Ritlektionen är sparad. Säg lär mig att rita för att fortsätta.",
   "teach_help": "Säg nästa för att fortsätta, igen för att höra ett steg en gång till, eller tillbaka för det förra.",
   "panel_who": "Vilka spelar?",
   "panel_points": "poäng"

@@ -104,6 +104,7 @@
   "where": "Imos polo debuxo {number} de {total}.",
   "help": "Adiviña o que debuxo. Di ríndome para ver a resposta, outra liña para unha pista, ou como vai o marcador.",
   "teach_where": "Iamos polo paso {step}.",
+  "teach_bye": "A clase de debuxo está gardada. Di ensíname a debuxar para continuar.",
   "teach_help": "Di seguinte para continuar, outra vez para oír un paso de novo, ou atrás para o anterior.",
   "panel_who": "Quen xoga?",
   "panel_points": "puntos"

@@ -104,6 +104,7 @@
   "where": "Siamo al disegno {number} di {total}.",
   "help": "Indovina cosa disegno. Di' mi arrendo per vedere la risposta, un'altra linea per un indizio, o qual è il punteggio.",
   "teach_where": "Eravamo al passaggio {step}.",
+  "teach_bye": "La lezione di disegno è salvata. Di' insegnami a disegnare per continuare.",
   "teach_help": "Di' avanti per continuare, ancora per risentire un passaggio, o indietro per quello prima.",
   "panel_who": "Chi gioca?",
   "panel_points": "punti"

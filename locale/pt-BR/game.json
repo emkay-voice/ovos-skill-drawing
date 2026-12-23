@@ -104,6 +104,7 @@
   "where": "Estamos no desenho {number} de {total}.",
   "help": "Adivinhe o que desenho. Diga desisto para ver a resposta, mais uma linha para uma dica, ou como está o placar.",
   "teach_where": "Estávamos no passo {step}.",
+  "teach_bye": "A aula de desenho está salva. Diga me ensina a desenhar para continuar.",
   "teach_help": "Diga próximo para continuar, de novo para ouvir um passo outra vez, ou volta para o anterior.",
   "panel_who": "Quem está jogando?",
   "panel_points": "pontos"

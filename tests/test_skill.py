@@ -243,3 +243,45 @@ def test_a_game_in_every_language(lang):
 def test_every_first_name_is_right(lang):
     for i in D.all_ids():
         assert D.judge(i, D.name(i, lang), lang) == "right", (lang, i)
+
+
+# -- a lesson with nobody there (#9) -------------------------------------------------------------
+
+def _lesson(skill, screen):
+    skill.handle_teach_thing(Message("x", {"thing": "a cat", "utterance": "teach me to draw a cat"}))
+    skill._screen = screen
+
+
+def test_a_lesson_without_a_screen_stops_when_nobody_answers(skill):
+    _lesson(skill, screen=False)
+    skill.handle_idle()
+    skill.handle_idle()
+    step = skill.game.g["step"]
+    assert step == 3
+    skill.handle_idle()
+    assert skill.game is None and "teach me to draw" in skill.said[-1]
+    skill.handle_teach(Message("x", {"utterance": "teach me to draw"}))
+    assert skill.game.g["drawing"] == "cat" and skill.game.g["step"] == step
+
+
+def test_an_answer_keeps_the_lesson_going(skill):
+    _lesson(skill, screen=False)
+    for _ in range(2):
+        skill.handle_idle()
+    skill.play_turn("again")
+    skill.handle_idle()
+    assert skill.game is not None
+
+
+def test_with_a_screen_the_lesson_goes_on_in_silence(skill):
+    _lesson(skill, screen=True)
+    for _ in range(3):
+        skill.handle_idle()
+    assert skill.game is not None
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_what_to_say_to_go_on_with_a_lesson_is_understood(lang):
+    said = D.normalize(load(ROOT / "locale" / lang / "game.json")["say"]["teach_bye"])
+    lines = (ROOT / "locale" / lang / "teach.intent").read_text(encoding="utf-8").splitlines()
+    assert any(D.normalize(x) in said for x in lines if x and "{" not in x and "(" not in x), lang

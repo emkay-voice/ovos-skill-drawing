@@ -105,6 +105,7 @@
   "where": "Vi er på tegning {number} av {total}.",
   "help": "Gjett hva jeg tegner. Si jeg gir opp for å se svaret, en strek til for et hint, eller hva er stillingen.",
   "teach_where": "Vi var på trinn {step}.",
+  "teach_bye": "Tegnetimen er lagret. Si lær meg å tegne for å fortsette.",
   "teach_help": "Si videre for å fortsette, igjen for å høre et trinn en gang til, eller tilbake for det forrige.",
   "panel_who": "Hvem er med?",
   "panel_points": "poeng"

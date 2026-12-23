@@ -39,6 +39,7 @@ from .picture import BG, compose
 
 IDLE = "drawing.idle"
 REMEMBER = 60
+UNANSWERED = 2          # steps a lesson without a screen says to nobody before it stops
 
 
 class DrawingSkill(BoardGameSkill):
@@ -55,6 +56,8 @@ class DrawingSkill(BoardGameSkill):
     def __init__(self, *args, **kwargs):
         self._mode = "guess"           # what the next start is: "guess" or "teach"
         self._lesson = None            # the drawing a lesson asked for
+        self._screen = False           # a screen shows the drawing
+        self._unanswered = 0           # steps said since somebody last said something
         super().__init__(*args, **kwargs)
 
     # -- what the game is ---------------------------------------------------------------
@@ -83,6 +86,7 @@ class DrawingSkill(BoardGameSkill):
             screen = bool(self.gui.connected)
         except Exception:
             screen = False
+        self._screen = screen
         game.voice = not (screen and self._on("pictures")) or self._on("describe_lines")
         return game
 
@@ -201,12 +205,19 @@ class DrawingSkill(BoardGameSkill):
 
     # -- turns, and nobody saying anything ----------------------------------------------
 
+    def say(self, key, **values):
+        if key == "bye" and self._mode == "teach":
+            key = "teach_bye"              # what to say to go on with the lesson, not the game
+        return super().say(key, **values)
+
     def start(self, fresh=False, utterance=""):
+        self._unanswered = 0
         super().start(fresh=fresh, utterance=utterance)
         self._wait()
 
     def play_turn(self, utterance):
         self._cancel_wait()
+        self._unanswered = 0
         super().play_turn(utterance)
         if not self.on_break:                  # a break: the drawing waits too
             self._wait()
@@ -238,6 +249,15 @@ class DrawingSkill(BoardGameSkill):
         game = self.game
         if not game or self.on_break:
             return
+        if game.g["mode"] == "teach" and not self._screen:
+            # with a screen somebody may well be drawing along in silence; without one, and
+            # nobody answering, the lesson would talk to itself to the end (#9)
+            if self._unanswered >= UNANSWERED:
+                self.save()
+                self.end()
+                self.speak(self.say("bye"))
+                return
+            self._unanswered += 1
         game.words = self._words()
         answer = game.idle()
         self._show()

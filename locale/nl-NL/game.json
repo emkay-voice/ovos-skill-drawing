@@ -104,6 +104,7 @@
   "where": "We zijn bij tekening {number} van {total}.",
   "help": "Raad wat ik teken. Zeg ik geef het op voor het antwoord, nog een lijn voor een hint, of wat is de stand.",
   "teach_where": "We waren bij stap {step}.",
+  "teach_bye": "De tekenles is bewaard. Zeg leer me tekenen om verder te gaan.",
   "teach_help": "Zeg verder om door te gaan, nog eens om een stap opnieuw te horen, of terug voor de vorige.",
   "panel_who": "Wie spelen er mee?",
   "panel_points": "punten"

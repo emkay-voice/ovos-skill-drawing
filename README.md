@@ -102,7 +102,8 @@ draw", and Emkay picks an easy one.
 
 Both still work. In the game Emkay says what it draws, line by line ("I'm
 drawing an oval for the body") - a guessing game of words. The teacher
-dictates the drawing, which is what it does anyway.
+dictates the drawing, which is what it does anyway - but when nobody has said
+anything for two steps, it saves the lesson and stops. "Next" keeps it going.
 
 ## The drawings
 

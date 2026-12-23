@@ -104,6 +104,7 @@
   "where": "On en est au dessin {number} sur {total}.",
   "help": "Devine ce que je dessine. Dis j'abandonne pour voir la réponse, encore un trait pour un indice, ou quel est le score.",
   "teach_where": "On en était à l'étape {step}.",
+  "teach_bye": "Le cours de dessin est enregistré. Dis apprends-moi à dessiner pour continuer.",
   "teach_help": "Dis suivant pour continuer, encore pour réentendre une étape, ou retour pour la précédente.",
   "panel_who": "Qui joue ?",
   "panel_points": "points"

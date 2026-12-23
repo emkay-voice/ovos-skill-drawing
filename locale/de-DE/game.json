@@ -105,6 +105,7 @@
   "where": "Wir sind bei Bild {number} von {total}.",
   "help": "Rate, was ich zeichne. Sag ich gebe auf für die Antwort, noch ein Strich für einen Tipp, oder wie ist der Stand.",
   "teach_where": "Wir waren bei Schritt {step}.",
+  "teach_bye": "Die Zeichenstunde ist gespeichert. Sag bring mir zeichnen bei, um weiterzumachen.",
   "teach_help": "Sag weiter, um weiterzumachen, nochmal, um einen Schritt noch einmal zu hören, oder zurück für den vorigen.",
   "panel_who": "Wer spielt mit?",
   "panel_points": "Punkte"

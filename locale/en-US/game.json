@@ -119,6 +119,7 @@
   "where": "We are at drawing {number} of {total}.",
   "help": "Guess what I draw. Say I give up to see the answer, one more line for a hint, or what's the score.",
   "teach_where": "We were at step {step}.",
+  "teach_bye": "The drawing lesson is saved. Say teach me to draw to go on.",
   "teach_help": "Say next to go on, again to hear a step once more, or back for the one before.",
   "panel_who": "Who is playing?",
   "panel_points": "points"

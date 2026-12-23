@@ -119,6 +119,7 @@
   "where": "Vi er ved tegning {number} af {total}.",
   "help": "Gæt hvad jeg tegner. Sig jeg giver op for at se svaret, en streg til for et hint, eller hvad er stillingen.",
   "teach_where": "Vi var ved trin {step}.",
+  "teach_bye": "Tegnetimen er gemt. Sig lær mig at tegne for at fortsætte.",
   "teach_help": "Sig videre for at fortsætte, igen for at høre et trin en gang til, eller tilbage for det forrige.",
   "panel_who": "Hvem spiller med?",
   "panel_points": "point"

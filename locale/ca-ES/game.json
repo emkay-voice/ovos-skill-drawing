@@ -104,6 +104,7 @@
   "where": "Som al dibuix {number} de {total}.",
   "help": "Endevina què dibuixo. Digues em rendeixo per veure la resposta, una altra línia per a una pista, o com va el marcador.",
   "teach_where": "Érem al pas {step}.",
+  "teach_bye": "La classe de dibuix està desada. Digues ensenya'm a dibuixar per continuar.",
   "teach_help": "Digues següent per continuar, un altre cop per tornar a sentir un pas, o enrere per a l'anterior.",
   "panel_who": "Qui juga?",
   "panel_points": "punts"

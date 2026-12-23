@@ -98,6 +98,7 @@
   "where": "{total} marrazkitik {number}.ean gaude.",
   "help": "Asmatu zer marrazten dudan. Esan amore ematen dut erantzuna ikusteko, beste marra bat pista baterako, edo nola doa markagailua.",
   "teach_where": "{step}. urratsean geunden.",
+  "teach_bye": "Marrazketa klasea gordeta dago. Esan irakatsi marrazten jarraitzeko.",
   "teach_help": "Esan hurrengoa jarraitzeko, berriro urrats bat berriro entzuteko, edo atzera aurrekorako.",
   "panel_who": "Nor dago jolasten?",
   "panel_points": "puntu"
