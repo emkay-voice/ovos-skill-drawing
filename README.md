@@ -31,20 +31,37 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 ## Settings
 
-All of them on the skill's page in the control panel too, where you can also
-start, stop or throw away the saved game.
-
-| Setting | Default | |
-|---|---|---|
-| `drawings_per_player` | 3 | Drawings for each player, when you are more than one |
-| `drawings_per_round` | 5 | Drawings when you play alone |
-| `seconds_per_line` | 12 | Seconds of silence before one more line is drawn |
-| `seconds_per_step` | 30 | Seconds of silence before the teacher goes on |
-| `pictures` | on | Draw on the screen |
-| `layout` | auto | The screen standing or lying – auto asks the screen |
-| `describe_lines` | off | Also say what is drawn when there is a screen |
+In the control panel, on the skill's page, where you can also start, stop or throw away the saved game.
 
 Guesses are heard without the wake word the whole time a drawing is on – the listener's hybrid mode, through [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening).
+
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-drawing.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `pictures` | `true` | Draw on the screen |
+| `layout` | `"auto"` | `"auto"` (as the screen stands), `"portrait"` or `"landscape"` |
+| `drawings_per_player` | `3` | Drawings for each player, when you are more than one |
+| `drawings_per_round` | `5` | Drawings when you play alone |
+| `describe_lines` | `false` | Also say what is drawn when there is a screen |
+| `seconds_per_line` | `12` | Seconds of silence before one more line is drawn |
+| `seconds_per_step` | `30` | Seconds of silence before the teacher goes on |
+
+For example, shorter rounds, with the drawing told too:
+
+```json
+{
+  "drawings_per_player": 2,
+  "describe_lines": true
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work at once.
+
+The skill keeps `players` and `recent` here too; leave them be.
 
 ## Languages
 
